@@ -1,15 +1,15 @@
-﻿# DOKUMEN KURIKULUM PENDIDIKAN TINGGI (KPT) 2026 — PROGRAM STUDI SISTEM DAN TEKNOLOGI INFORMASI (SISTEKIN)
+# DOKUMEN KURIKULUM PENDIDIKAN TINGGI (KPT) 2026 — PROGRAM STUDI SISTEM DAN TEKNOLOGI INFORMASI (SISTEKIN)
 
 **Fakultas Sains dan Teknologi Informasi (FSTI) — Universitas Widyagama Malang**
 **Program Sarjana (S1) — KKNI Level 6 — Tahun 2026**
 
 > **STATUS DRAFT — HARAP DIBACA**
-> Draft markdown ini mengikuti **format dan urutan `Template_KPT_2024.docx` (BAB I–XIV + Lampiran, 35 tabel)** dan diisi dengan bahan definitif dari folder `KURIKULUM2026_REVISI/` (Dok. 001–023, konsensus `AGENTS.md`).
+> Draft markdown ini mengikuti **format dan urutan `Template_KPT_2024.docx` (BAB I–XIV + 38 butir lampiran, 35 tabel)** dan diisi dengan bahan definitif dari folder `KURIKULUM2026_REVISI/` (Dok. 001–053, konsensus `AGENTS.md`).
 > Tanda: **[TERISI]** = konten definitif SISTEKIN verbatim dari dokumen sumber · **[PERLU DATA UPPS]** = wajib data resmi, tidak boleh dikarang. Seluruh tabel di bawah berisi konten asli verbatim.
 > Ground truth: paket ditempuh **146 SKS / 55 MK** (8 MKWU 13 + 13 FSTI 36 + 28 Core STI 79 + 6 Elektif 18); portofolio **182 SKS / 67 MK**; **14 CPL, 4 PL, 3 PEO**; 3 peminatan **STA/STB/STC-501, 601-602, 701-703**.
 
 ---
-## HALAMAN SAMPUL **[TERISI]**
+# HALAMAN SAMPUL **[TERISI]**
 
 | Komponen | Uraian |
 |---|---|
@@ -19,7 +19,7 @@
 | Jenjang | Sarjana (S1) — KKNI Level 6 |
 | Tahun Kurikulum | 2026 |
 
-## LEMBAR PENGESAHAN **[PERLU DATA UPPS]**
+# LEMBAR PENGESAHAN **[PERLU DATA UPPS]**
 
 Dokumen Kurikulum Pendidikan Tinggi Program Studi Sistem dan Teknologi Informasi FSTI Universitas Widyagama Malang ini disusun sebagai pedoman penyelenggaraan pendidikan.
 
@@ -28,26 +28,26 @@ Dokumen Kurikulum Pendidikan Tinggi Program Studi Sistem dan Teknologi Informasi
 | [Nama Kaprodi — PERLU DATA UPPS] | [Nama Dekan — PERLU DATA UPPS] |
 | Malang, [Tanggal Bulan Tahun — PERLU DATA UPPS] | Malang, [Tanggal Bulan Tahun — PERLU DATA UPPS] |
 
-## KATA PENGANTAR **[TERISI]**
+# KATA PENGANTAR **[TERISI]**
 
 Puji syukur ke hadirat Tuhan Yang Maha Esa atas tersusunnya Dokumen Kurikulum Pendidikan Tinggi Program Studi Sistem dan Teknologi Informasi. Dokumen ini disusun berorientasi pada capaian pembelajaran lulusan, kebutuhan masyarakat, perkembangan IPTEKS, serta regulasi Permendikbudristek No. 53/2023 dan Panduan KPT 2024 Edisi V. Penyusunan melibatkan pimpinan fakultas/prodi, dosen, mahasiswa, mitra DUDI, alumni, dan pengguna lulusan. Sumber isi: Dok. 001–023 folder `KURIKULUM2026_REVISI/`.
 
 Malang, [Tanggal Bulan Tahun — PERLU DATA UPPS]
 Ketua Program Studi SISTEKIN — [Nama — PERLU DATA UPPS]
 
-## DAFTAR ISI **[TERISI]**
+# DAFTAR ISI **[TERISI]**
 
 HALAMAN SAMPUL · LEMBAR PENGESAHAN · KATA PENGANTAR · DAFTAR ISI · DAFTAR TABEL · DAFTAR GAMBAR · DAFTAR SINGKATAN · BAB I IDENTITAS · BAB II EVALUASI DAN ANALISIS KEBUTUHAN · BAB III LANDASAN · BAB IV VISI MISI TUJUAN STRATEGI NILAI · BAB V PL PEO CPL · BAB VI BK DAN BoK · BAB VII MK DAN SKS · BAB VIII MATRIKS PETA MASA TEMPUH · BAB IX MODALITAS DAN RPS · BAB X MBKM · BAB XI PENILAIAN DAN CPL · BAB XII MANAJEMEN · BAB XIII PENERIMAAN MAHASISWA · BAB XIV PENUTUP · LAMPIRAN · DAFTAR PUSTAKA
 
-## DAFTAR TABEL — sumber Template 35 tabel, terisi SISTEKIN
+# DAFTAR TABEL — sumber Template 35 tabel, terisi SISTEKIN
 
 T0 Identitas · T1 Pengesahan · T2 Singkatan · T4 Evaluasi 11x4 · T5 Stakeholder 7x3 · T6 Benchmarking 3x4 · T7 Tujuan-Strategi-Indikator · T8 PEO · T9 PL · T10 CPL 14 · T11 PL-CPL · T12 CPL-KKNI · T13 BK · T14 CPL-BK · T15 Kedalaman-Keluasan · T16 MK Lama · T17 Pembentukan MK · T18 Daftar MK 55 · T19 Rekap Kelompok · T20-T27 Struktur per Semester · T28 Rekap SKS · T29 MK-CPL · T30 Konsentrasi · T31 RPS · T32 MBKM · T33 Rekognisi · T34 Penilaian CPL. Rincian penuh: Dok. 004, 005, 007, 011.
 
-## DAFTAR GAMBAR — sumber Dok. 001, 005, 012, 016, 010
+# DAFTAR GAMBAR — sumber Dok. 001, 005, 012, 016, 010
 
 G1 Mindmap VMTS 2045 (Dok. 001) · G2 Journey 8 Semester (Dok. 005) · G3 Tree Prasyarat (Dok. 012) · G4 Pipeline AI 5 tahap (Dok. 016) · G5 Siklus PPEPP (Dok. 010). File gambar menyusul saat konversi DOCX/PDF.
 
-## DAFTAR SINGKATAN **[TERISI]**
+# DAFTAR SINGKATAN **[TERISI]**
 
 | Singkatan | Kepanjangan |
 |---|---|
@@ -76,17 +76,25 @@ G1 Mindmap VMTS 2045 (Dok. 001) · G2 Journey 8 Semester (Dok. 005) · G3 Tree P
 
 ## 1.1 Identitas Program Studi
 
-| No | Butir | Isian |
-|---|---|---|
-| 1 | Nama Perguruan Tinggi | Universitas Widyagama Malang |
-| 2 | Fakultas | Fakultas Sains dan Teknologi Informasi (FSTI) |
-| 3 | Program Studi | Sistem dan Teknologi Informasi (SISTEKIN) |
-| 4 | Peringkat Akreditasi | **[PERLU DATA UPPS]** — nomor SK LAM INFOKOM/BAN-PT |
-| 5 | Jenjang | Sarjana (S1) — KKNI Level 6 |
-| 6 | Gelar Lulusan | **[PERLU DATA UPPS]** — sesuai SK izin pembukaan prodi |
-| 7 | Visi Keilmuan | Menjadi Program Studi Sistem dan Teknologi Informasi yang bermutu, mandiri, bermartabat, dan berwawasan global, serta unggul dalam pengembangan sistem dan teknologi informasi cerdas terintegrasi kecerdasan artifisial, serta technopreneurship berbasis kebutuhan masyarakat dan industri pada tahun 2045. |
-| 8 | Website / Email | **[PERLU DATA UPPS]** |
-| 9 | SK Izin / Tahun Pertama | **[PERLU DATA UPPS]** |
+| Komponen | Uraian |
+|---|---|
+| Nama Perguruan Tinggi | Universitas Widyagama Malang |
+| Fakultas | Fakultas Sains dan Teknologi Informasi (FSTI) |
+| Nama Program Studi | Sistem dan Teknologi Informasi (SISTEKIN) |
+| Jenjang Pendidikan | Sarjana (S1) — KKNI Level 6 |
+| Gelar Lulusan | **[PERLU DATA UPPS]** — sesuai SK izin pembukaan prodi |
+| Nomor SK Pendirian Program Studi | **[PERLU DATA UPPS]** |
+| Tanggal SK Pendirian | **[PERLU DATA UPPS]** |
+| Tanggal Berdiri Program Studi | **[PERLU DATA UPPS]** |
+| Status Akreditasi | **[PERLU DATA UPPS]** |
+| Lembaga Akreditasi | **[PERLU DATA UPPS]** — BAN-PT / LAM INFOKOM |
+| Nomor SK Akreditasi | **[PERLU DATA UPPS]** |
+| Alamat Program Studi | **[PERLU DATA UPPS]** |
+| Website | **[PERLU DATA UPPS]** |
+| Email | **[PERLU DATA UPPS]** |
+| Ketua Program Studi | **[PERLU DATA UPPS]** |
+
+> Visi Keilmuan Program Studi disajikan pada Bab IV §4.5. Butir yang bertanda **[PERLU DATA UPPS]** memerlukan dokumen resmi tingkat fakultas/universitas (SK pendirian, SK akreditasi, SK pengangkatan Kaprodi) dan tidak dapat diturunkan dari dokumen rancangan kurikulum.
 
 ## 1.2 Sejarah Singkat Program Studi — sumber Dok. 001
 
@@ -111,14 +119,18 @@ Evaluasi memastikan relevansi terhadap IPTEKS, DUDI, dan SN-Dikti. SISTEKIN belu
 
 | Aspek yang Dievaluasi | Kondisi Saat Ini | Permasalahan | Rekomendasi Perbaikan |
 |---|---|---|---|
-| Kebutuhan | Tren AI, cloud, cyber, platform | K2025 tanpa peminatan | 3 peminatan @18 SKS (Dok. 006) |
-| Desain CPL-RPS | CPL lama, RPS belum OBE penuh | Redundansi, gap asesmen | 14 CPL + silabus 67 MK (Dok. 003, 007) |
-| Struktur SKS | 56 MK/146 SKS semua wajib | Kaku, MBKM sulit | 146/55 ditempuh, 182/67 portofolio (Dok. 005) |
-| Sumber daya | [PERLU DATA UPPS] | [isi] | [isi] |
-| Proses | Perlu Case Method/PjBL | IKU 7 belum 50% | 4x asesmen, PjBL (Dok. 008) |
-| Capaian | Belum ada lulusan | Tidak terukur | Formula CPL (Dok. 008) |
+| Profil Lulusan | K2025 belum merumuskan profil lulusan role-based yang terukur | Profil lama tidak dipetakan ke jalur peminatan | 4 Profil Lulusan role-based + 3 PEO (Dok. 002) |
+| CPL | CPL K2025 berbasis kategori, belum memakai kode baku | Sulit ditelusuri ke BoK dan ke mata kuliah | 14 CPL dengan kode baku `CPL-01` s.d. `CPL-14` + genealogi IS2020/IT2017 (Dok. 003, Dok. 004 §0) |
+| Struktur Mata Kuliah | 56 MK / 146 SKS, seluruhnya wajib, tanpa peminatan | Kaku; menyulitkan MBKM dan spesifikasi keilmuan | 146 SKS / 55 MK ditempuh + 3 peminatan @ 6 MK (Dok. 005, Dok. 006) |
+| Bahan Kajian | BoK belum dipetakan eksplisit ke CPL | Klaim kesesuaian APTIKOM tidak dapat diverifikasi | 21 BoK IS2020 + 15 BoK IT2017 dipetakan ke 14 CPL (Dok. 003 §4–§5) |
+| RPS | RPS K2025 belum berformat OBE penuh | CPMK dan Sub-CPMK tidak terukur | Format RPS 8 kolom baku SN-Dikti + CPMK ABCD (Dok. 052, Dok. 053) |
+| Metode Pembelajaran | Dominan ceramah; bobot evaluasi berbasis proyek belum ≥50% | IKU 7 belum terpenuhi | Case Method / PjBL pada MK inti dan peminatan; 20 MK +P praktikum |
+| Penilaian | Skema asesmen belum baku antar-mata kuliah | Ketercapaian CPL tidak dapat dihitung | 4x titik asesmen baku + rumus attainment CPL (Dok. 008) |
+| MBKM | K2025 tidak memiliki jalur konversi MBKM | Hak belajar di luar program studi tidak terakomodasi | Jendela MBKM Semester 6–7 s.d. 20 SKS + tabel rekognisi (Dok. 006) |
+| Sarana Prasarana | **[PERLU DATA UPPS]** | **[PERLU DATA UPPS]** | **[PERLU DATA UPPS]** |
+| Kesesuaian dengan DUDI | Kurikulum K2025 belum memuat integrasi AI ke sistem dan platform nyata | Lulusan kurang siap berperan sebagai integrator AI | Positioning "Integrator AI nyata" + `STI-726` Integrasi AI, `STI-727` Smart City (Dok. 001) |
 
-Rincian Tabel B 6 tahap x 5 kolom menunggu data riil; kerangka di Dok. 022.
+> Rincian Tabel B (6 tahap × 5 kolom) menunggu data riil hasil evaluasi; kerangka kerja tersedia pada Dok. 022.
 
 ## 2.4 Analisis Kebutuhan Pemangku Kepentingan
 
@@ -128,10 +140,14 @@ Melibatkan pimpinan, dosen, mahasiswa, DUDI, alumni, pengguna lulusan, APTIKOM/I
 
 | Stakeholder | Masukan | Implikasi terhadap Kurikulum |
 |---|---|---|
-| DUDI/Industri | Butuh integrator AI, cloud, cyber, platform + etika | PL-1 s.d. PL-4, KK1-KK6, magang/PKL |
-| Alumni/Pengguna | [menunggu kohor pertama; proksi FGD] | Tracer Dok. 010 disiapkan |
-| Asosiasi (APTIKOM) | IS2020 + IT2017 | 21 BoK IS + 15 BoK IT (Dok. 003) |
-| Masyarakat/UMKM | Transformasi digital tepat guna | KPM 3 SKS, Smart City 2 SKS |
+| Dosen | **[PERLU DATA UPPS]** — notulensi rapat prodi; kerangka FGD pada Dok. 022 | Pemetaan CPL–BoK–MK dan penyelarasan RPS ke format 8 kolom SN-Dikti |
+| Mahasiswa | **[PERLU DATA UPPS]** — survei beban belajar dan kepuasan pembelajaran | Batas 20 SKS pada Semester 1–2; mitigasi beban SKS teori (Dok. 013, Dok. 014) |
+| Alumni | Belum ada kohor lulusan; masukan menggunakan proksi FGD | Instrumen tracer study disiapkan dan dijalankan setelah kohor pertama lulus (Dok. 010) |
+| Pengguna Lulusan | **[PERLU DATA UPPS]** — FGD calon pemberi kerja; kebutuhan integrasi AI, cloud, cyber, platform, dan etika digital | 4 Profil Lulusan role-based dan 3 PEO (Dok. 002); CPL-09 s.d. CPL-14 |
+| Mitra Industri | Butuh integrator AI ke sistem dan platform nyata, bukan peneliti algoritma murni | Magang/PKL, jendela MBKM Semester 6–7, Capstone Project FSTI |
+| Pakar/Asosiasi | APTIKOM SI v2.0 (IS2020) dan TI 2023 (IT2017); ACM/IEEE CC2020 | 21 BoK IS + 15 BoK IT; genealogi 14 CPL (Dok. 003) |
+
+> Masukan masyarakat/UMKM (transformasi digital tepat guna) tidak memiliki baris tersendiri pada Tabel 2.5 karena struktur template menetapkan 6 kelompok stakeholder. Implikasinya sudah terakomodasi melalui Kuliah Pengabdian Masyarakat (`MKU-507`, 3 SKS) dan Smart City & Pemerintahan Digital (`STI-727`, 2 SKS).
 
 ## 2.6 Tracer Study
 
@@ -141,8 +157,8 @@ Belum ada lulusan. Bagian ini diisi analisis kebutuhan pengguna prospektif, FGD,
 
 | PT/Prodi Pembanding | Aspek Dibandingkan | Hasil | Implikasi |
 |---|---|---|---|
-| SI APTIKOM v2.0 / IS2020 | CPL, BK 01-19 | Adopsi 19 BoK IS | P1-P4, KK1-KK2 |
-| TI 2023 / IT2017 | Infra, security | Adopsi 14 BoK IT | KK3-KK4, OS/Jaringan Sem 3 |
+| SI APTIKOM v2.0 / IS2020 | CPL, BK 01-19 | Adopsi 19 BoK IS | CPL-05–CPL-08, CPL-09–CPL-10 |
+| TI 2023 / IT2017 | Infra, security | Adopsi 14 BoK IT | CPL-11–CPL-12, OS/Jaringan Sem 3 |
 | Prodi sejenis | Struktur 144-146 SKS | Batas 20 SKS Sem 1-2 | Sem1 19, Sem2 20 |
 
 ---
@@ -175,9 +191,9 @@ Pengalaman K2025 (56 MK wajib) menjadi pijakan; peleburan 4 klaster (G-1 s.d. G-
 
 ## 4.2 Misi Universitas Widyagama Malang — **[PERLU DATA UPPS]**
 
-## 4.3 Visi Fakultas Sains, Teknologi, dan Informatika — **[PERLU DATA UPPS]**
+## 4.3 Visi Fakultas Sains dan Teknologi Informasi — **[PERLU DATA UPPS]**
 
-## 4.4 Misi Fakultas Sains, Teknologi, dan Informatika — **[PERLU DATA UPPS]**
+## 4.4 Misi Fakultas Sains dan Teknologi Informasi — **[PERLU DATA UPPS]**
 
 ## 4.5 Visi Keilmuan Program Studi
 
@@ -189,14 +205,17 @@ Menjadi Program Studi Sistem dan Teknologi Informasi yang bermutu, mandiri, berm
 
 ## 4.7 Tujuan Program Studi
 
-| Tujuan Program Studi | Strategi Pencapaian | Indikator Keberhasilan |
-|---|---|---|
-| Lulusan kompeten SI+TI+AI aplikatif berdaya saing global | 146/55 OBE, PjBL, praktikum 43,2% | CPL attainment, masa tunggu, kesesuaian kerja |
-| Riset terapan dan publikasi solutif | Pipeline AI 5 tahap, capstone | Publikasi, produk, HKI |
-| Technopreneur dan tech founders | KWU I-II, startup, capstone | Startup, MVP, sertifikasi |
-| Jejaring tri-dharma | MBKM, PKL, APTIKOM/IEEE/ACM | MoU, MBKM 20 SKS |
+Lima tujuan Program Studi SISTEKIN 2026, diturunkan dari VMTS 2045 dan 3 PEO: (1) menghasilkan lulusan yang kompeten dalam rekayasa sistem dan teknologi informasi cerdas terintegrasi kecerdasan artifisial; (2) menghasilkan lulusan yang berkarakter, beretika digital, dan bertanggung jawab atas profesi; (3) menghasilkan inovator produk digital dan technopreneur yang mandiri; (4) menghasilkan riset terapan dan publikasi yang solutif bagi masyarakat dan industri; (5) membangun jejaring tri-dharma yang berkelanjutan dengan industri, asosiasi profesi, dan lembaga riset. Pemetaan tiap tujuan ke strategi pencapaian dan indikator keberhasilannya disajikan pada Tabel 4.8.
 
 ## 4.8 Strategi Pencapaian Tujuan Program Studi
+
+| Tujuan Program Studi | Strategi Pencapaian | Indikator Keberhasilan |
+|---|---|---|
+| **Tujuan 1** — Lulusan kompeten dalam rekayasa sistem dan teknologi informasi cerdas terintegrasi AI | Kurikulum OBE 146 SKS / 55 MK; 20 MK +P praktikum (43,2% SKS); Case Method dan PjBL pada MK inti dan peminatan | Ketercapaian CPL ≥65 per individu dan ≥80% kohor; masa tunggu kerja; kesesuaian bidang kerja (tracer study) |
+| **Tujuan 2** — Lulusan berkarakter, beretika digital, dan bertanggung jawab atas profesi | MKWU 13 SKS; Etika Profesi & Hukum Digital (FST-206); KPM (MKU-507); Capstone (FST-610); PKL (FST-612) | Ketercapaian CPL-01; pelanggaran etika akademik = 0; penilaian sikap pada portofolio Capstone dan PKL |
+| **Tujuan 3** — Inovator produk digital dan technopreneur yang mandiri | Kewirausahaan I (MKU-204) dan II; Inovasi Teknologi dan Startup Digital (STI-728); Capstone Project FSTI (FST-610) | Jumlah MVP dan startup yang dirintis; produk digital terpublikasi; sertifikasi profesi |
+| **Tujuan 4** — Riset terapan dan publikasi yang solutif | Metodologi Penelitian (FST-611); Pra-Skripsi (FST-613); Skripsi / 4 opsi Tugas Akhir non-skripsi; pipeline AI 5 tahap (Dok. 016) | Jumlah publikasi ilmiah dan HKI; produk terapan yang diadopsi mitra; kelulusan tepat waktu |
+| **Tujuan 5** — Jejaring tri-dharma yang berkelanjutan | MBKM hingga 20 SKS pada Semester 6–7; PKL; kemitraan APTIKOM, IEEE, dan ACM; tracer study berkala | Jumlah MoU aktif; realisasi konversi SKS MBKM; tingkat kepuasan mitra industri |
 
 Tahap Fondasi Sem 1-2 (max 20 SKS), Inti Sem 3-4 (OS/Jaringan Sem 3; ML/Cloud Sem 4), Spesialisasi Sem 5-7 (peminatan + IoT + Platform + Smart City), Penyelesaian Sem 8 (skripsi/4 opsi non-skripsi).
 
@@ -220,10 +239,10 @@ Kepemimpinan (leadership) melekat lintas-PEO, bukan PEO terpisah: PEO-1 memimpin
 
 | Kode | Profil Lulusan | Basis Peminatan | CPL Khusus Utama |
 |---|---|---|---|
-| PL-1 | Intelligent Information Systems & Data/AI Engineer | P1: Integrated Smart Systems | KK1 (AI & ML System), KK2 (Data & MLOps) |
-| PL-2 | Cloud Infrastructure, Cybersecurity & Smart Systems Integrator | P2: Cloud Infra & Cybersecurity | KK3 (Cloud, IoT, Cyber), KK4 (IT Governance) |
-| PL-3 | UI/UX Designer & Digital Platform Engineer | P3: Digital Platform Eng. | KK5 (UI/UX & Platform), P4 (Software & Web/Mob) |
-| PL-4 | Digital Technopreneur & IT Product Innovator | Lintas Peminatan / Capstone Ecosystem | KK6 (Techno & Agile), S1, KU1, KU2, KU3 |
+| PL-1 | Intelligent Information Systems & Data/AI Engineer | P1: Integrated Smart Systems | CPL-09 (AI & ML System), CPL-10 (Data & MLOps) |
+| PL-2 | Cloud Infrastructure, Cybersecurity & Smart Systems Integrator | P2: Cloud Infra & Cybersecurity | CPL-11 (Cloud, IoT, Cyber), CPL-12 (IT Governance) |
+| PL-3 | UI/UX Designer & Digital Platform Engineer | P3: Digital Platform Eng. | CPL-13 (UI/UX & Platform), CPL-08 (Software & Web/Mob) |
+| PL-4 | Digital Technopreneur & IT Product Innovator | Lintas Peminatan / Capstone Ecosystem | CPL-14 (Techno & Agile), CPL-01, CPL-02, CPL-03, CPL-04 |
 
 Rincian deskripsi dan profesi tiap profil:
 
@@ -239,47 +258,49 @@ Rincian deskripsi dan profesi tiap profil:
 
 | Kode CPL | Rumusan CPL SISTEKIN 2026 |
 |---|---|
-| **S1** | Bertakwa kepada Tuhan Yang Maha Esa, menginternalisasi nilai, norma, etika digital dan hukum profesi, menjunjung tinggi kejujuran dan integritas, mampu bekerja sama secara produktif dalam tim lintas disiplin, serta menunjukkan sikap tanggung jawab atas pekerjaan di bidang keahliannya secara mandiri. |
-| **KU1** | Mampu menerapkan pemikiran logis, kritis, sistematis, dan inovatif dalam menganalisis permasalahan komputasi serta mengkaji implikasi pengembangan atau implementasi iptek sesuai kaidah, tata cara, dan etika ilmiah. |
-| **KU2** | Mampu mengomunikasikan gagasan, rancangan arsitektur, dan solusi teknis secara efektif baik lisan maupun tulisan, serta memelihara dan mengembangkan jaringan kerja kolaboratif dengan pemangku kepentingan industri. |
-| **KU3** | Mampu mengambil keputusan yang tepat berdasarkan analisis data dan informasi, bertanggung jawab atas pencapaian hasil kerja kelompok, melakukan evaluasi diri, serta mengelola pembelajaran mandiri sepanjang hayat (lifelong learning). |
-| **P1** | Menguasai konsep dasar sains, matematika terapan (kalkulus, aljabar linear, statistika, matematika diskrit, logika) sebagai fondasi pemecahan masalah rekayasa sistem informasi dan komputasi cerdas yang kompleks. |
-| **P2** | Menguasai konsep teoretis sistem informasi, analisis & perancangan sistem, arsitektur enterprise, metodologi pengembangan perangkat lunak, serta proses bisnis organisasi untuk transformasi digital. |
-| **P3** | Menguasai prinsip dan konsep infrastruktur TI, jaringan komputer, komputasi awan (cloud), keamanan informasi & siber, tata kelola TI, serta manajemen proyek sistem dan teknologi informasi. |
-| **P4** | Menguasai prinsip rekayasa perangkat lunak modern (web, mobile, distributed), manajemen basis data relasional/NoSQL, rekayasa data & visualisasi, serta prinsip desain interaksi pengalaman pengguna (UI/UX). |
-| **KK1** | Mampu menganalisis, merancang, dan mengembangkan sistem informasi cerdas terintegrasi kecerdasan artifisial (AI/ML, NLP, Computer Vision, Smart Sys, DSS) guna memecahkan masalah kompleks organisasi dan industri. |
-| **KK2** | Mampu merekayasa pipeline data skala besar (Data Engineering), membangun model machine learning/deep learning, serta menerapkan MLOps untuk solusi analitik dan visualisasi data bisnis. |
-| **KK3** | Mampu merancang, mengintegrasikan, dan mengelola infrastruktur komputasi awan (Cloud/DevOps), sistem sensor cerdas (IoT), dan ketahanan siber (Cybersecurity) secara andal, terukur, dan aman. |
-| **KK4** | Mampu merancang tata kelola TI (IT Governance), melakukan audit sistem informasi, serta memastikan kepatuhan terhadap standar industri dan manajemen risiko (COBIT, ITIL, ISO 27001). |
-| **KK5** | Mampu merancang pengalaman pengguna berbasis riset (UI/UX) serta merekayasa platform digital modern yang skalabel (Microservices, Web/Mobile, API, SaaS, BPA). |
-| **KK6** | Mampu merancang, memvalidasi model bisnis (Lean Startup/MVP), mengelola proyek agile, serta mendirikan usaha rintisan teknologi (technopreneurship) mandiri berbasis kebutuhan pasar. |
+| **CPL-01** *(alias S1)* | Bertakwa kepada Tuhan Yang Maha Esa, menginternalisasi nilai, norma, etika digital dan hukum profesi, menjunjung tinggi kejujuran dan integritas, mampu bekerja sama secara produktif dalam tim lintas disiplin, serta menunjukkan sikap tanggung jawab atas pekerjaan di bidang keahliannya secara mandiri. |
+| **CPL-02** *(alias KU1)* | Mampu menerapkan pemikiran logis, kritis, sistematis, dan inovatif dalam menganalisis permasalahan komputasi serta mengkaji implikasi pengembangan atau implementasi iptek sesuai kaidah, tata cara, dan etika ilmiah. |
+| **CPL-03** *(alias KU2)* | Mampu mengomunikasikan gagasan, rancangan arsitektur, dan solusi teknis secara efektif baik lisan maupun tulisan, serta memelihara dan mengembangkan jaringan kerja kolaboratif dengan pemangku kepentingan industri. |
+| **CPL-04** *(alias KU3)* | Mampu mengambil keputusan yang tepat berdasarkan analisis data dan informasi, bertanggung jawab atas pencapaian hasil kerja kelompok, melakukan evaluasi diri, serta mengelola pembelajaran mandiri sepanjang hayat (lifelong learning). |
+| **CPL-05** *(alias P1)* | Menguasai konsep dasar sains, matematika terapan (kalkulus, aljabar linear, statistika, matematika diskrit, logika) sebagai fondasi pemecahan masalah rekayasa sistem informasi dan komputasi cerdas yang kompleks. |
+| **CPL-06** *(alias P2)* | Menguasai konsep teoretis sistem informasi, analisis & perancangan sistem, arsitektur enterprise, metodologi pengembangan perangkat lunak, serta proses bisnis organisasi untuk transformasi digital. |
+| **CPL-07** *(alias P3)* | Menguasai prinsip dan konsep infrastruktur TI, jaringan komputer, komputasi awan (cloud), keamanan informasi & siber, tata kelola TI, serta manajemen proyek sistem dan teknologi informasi. |
+| **CPL-08** *(alias P4)* | Menguasai prinsip rekayasa perangkat lunak modern (web, mobile, distributed), manajemen basis data relasional/NoSQL, rekayasa data & visualisasi, serta prinsip desain interaksi pengalaman pengguna (UI/UX). |
+| **CPL-09** *(alias KK1)* | Mampu menganalisis, merancang, dan mengembangkan sistem informasi cerdas terintegrasi kecerdasan artifisial (AI/ML, NLP, Computer Vision, Smart Sys, DSS) guna memecahkan masalah kompleks organisasi dan industri. |
+| **CPL-10** *(alias KK2)* | Mampu merekayasa pipeline data skala besar (Data Engineering), membangun model machine learning/deep learning, serta menerapkan MLOps untuk solusi analitik dan visualisasi data bisnis. |
+| **CPL-11** *(alias KK3)* | Mampu merancang, mengintegrasikan, dan mengelola infrastruktur komputasi awan (Cloud/DevOps), sistem sensor cerdas (IoT), dan ketahanan siber (Cybersecurity) secara andal, terukur, dan aman. |
+| **CPL-12** *(alias KK4)* | Mampu merancang tata kelola TI (IT Governance), melakukan audit sistem informasi, serta memastikan kepatuhan terhadap standar industri dan manajemen risiko (COBIT, ITIL, ISO 27001). |
+| **CPL-13** *(alias KK5)* | Mampu merancang pengalaman pengguna berbasis riset (UI/UX) serta merekayasa platform digital modern yang skalabel (Microservices, Web/Mobile, API, SaaS, BPA). |
+| **CPL-14** *(alias KK6)* | Mampu merancang, memvalidasi model bisnis (Lean Startup/MVP), mengelola proyek agile, serta mendirikan usaha rintisan teknologi (technopreneurship) mandiri berbasis kebutuhan pasar. |
 
-Genealogi: S1 dari SN-Dikti Sikap + CPL-S01–S08; KU1–KU3 dari SN-Dikti KU + CPL-KU01–KU08; P1–P4 dari CPL-P01–P17 + IT2017 P1–P2; KK1–KK6 dari CPL-K01–K17 + IT2017 KK1–KK3 (Dok. 003 §2). Indikator kinerja dan target Bloom: S1 A3; KU1 C4; KU2–KU3 C5; P1 C3; P2–P4 C4; KK1–KK3 C6; KK4 C5; KK5–KK6 C6 (Dok. 003 §3). Total tepat 14 CPL.
+Genealogi: CPL-01 dari SN-Dikti Sikap + CPL-S01–S08; CPL-02–CPL-04 dari SN-Dikti KU + CPL-KU01–KU08; CPL-05–CPL-08 dari CPL-P01–P17 + IT2017 P1–P2; CPL-09–CPL-14 dari CPL-K01–K17 + IT2017 KK1–KK3 (Dok. 003 §2). Indikator kinerja dan target Bloom: CPL-01 A3; CPL-02 C4; CPL-03–CPL-04 C5; CPL-05 C3; CPL-06–CPL-08 C4; CPL-09–CPL-11 C6; CPL-12 C5; CPL-13–CPL-14 C6 (Dok. 003 §3). Total tepat 14 CPL. Tabel persamaan kode baku ↔ alias kategori: Dok. 004 §0.
+
+> **Catatan anti-kolisi notasi.** (a) "(S1)" pada judul program studi adalah jenjang Sarjana, bukan kode CPL. (b) Label peminatan P1/P2/P3 adalah jalur peminatan, berbeda dari CPL-05 s.d. CPL-07. (c) Kode `CPL-S01–S08`, `CPL-KU01–KU08`, `CPL-P01–P17`, `CPL-K01–K17` (IS2020) serta `P1–P2` dan `KK1–KK3` (IT2017) adalah kode standar rujukan, bukan alias CPL SISTEKIN.
 
 ## 5.4 Matriks Hubungan Profil Lulusan dengan CPL — sumber verbatim Dok. 003 §6
 
-| Profil Lulusan SISTEKIN 2026 | Peminatan Terkait | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 | KK4 | KK5 | KK6 |
+| Profil Lulusan SISTEKIN 2026 | Peminatan Terkait | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **PL-1: Intelligent IS Developer & AI Engineer** | P1 | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | ⭐⭐⭐ | ⭐⭐⭐ | | | ⭐ | |
-| **PL-2: Cloud & Cybersecurity Specialist** | P2 | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | | | | ⭐⭐⭐ | ⭐⭐⭐ | | |
-| **PL-3: UI/UX & Digital Platform Engineer** | P3 | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | | ⭐ | | | | | ⭐⭐⭐ | ⭐⭐ |
-| **PL-4: IT Project Manager & Technopreneur** | P3 / P1 / P2 | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | ⭐ | ⭐ | ⭐ | | | | ⭐⭐ | ⭐⭐⭐ |
+| **PL-1: Intelligent Information Systems & Data/AI Engineer** | P1 | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | ⭐⭐⭐ | ⭐⭐⭐ | | | ⭐ | |
+| **PL-2: Cloud Infrastructure, Cybersecurity & Smart Systems Integrator** | P2 | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | | | | ⭐⭐⭐ | ⭐⭐⭐ | | |
+| **PL-3: UI/UX Designer & Digital Platform Engineer** | P3 | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | | ⭐ | | | | | ⭐⭐⭐ | ⭐⭐ |
+| **PL-4: Digital Technopreneur & IT Product Innovator** | Lintas Peminatan | ⭐ | ⭐ | ⭐ | ⭐ | | ⭐ | ⭐ | ⭐ | ⭐ | | | | ⭐⭐ | ⭐⭐⭐ |
 
-⭐⭐⭐ Major Competency; ⭐⭐ Supporting; ⭐ Foundational. Matriks PEO×CPL: PEO-1 = S1,KU1-3,P1-P4,KK1-KK5; PEO-2 = S1,KU1-3,P2-P4,KK5,KK6,KK1; PEO-3 = seluruh 14 CPL (Dok. 003 §7, Dok. 010 §3.3).
+⭐⭐⭐ Major Competency; ⭐⭐ Supporting; ⭐ Foundational. Matriks PEO×CPL (Dok. 004 §2): PEO-1 = CPL-01, CPL-02, CPL-04, CPL-05, CPL-06, CPL-07, CPL-08, CPL-09, CPL-10, CPL-11, CPL-12, CPL-13, CPL-14; PEO-2 = CPL-01, CPL-02, CPL-03, CPL-04, CPL-06, CPL-08, CPL-13, CPL-14; PEO-3 = CPL-01, CPL-02, CPL-03, CPL-05, CPL-06, CPL-07, CPL-08, CPL-09, CPL-10, CPL-11, CPL-12.
 
 ## 5.5 Matriks CPL dengan KKNI dan SN-Dikti — sumber Dok. 003 §2
 
 | Kode CPL | Unsur KKNI/SN-Dikti | Keterangan Kesesuaian |
 |---|---|---|
-| S1 | SN-Dikti Sikap Butir 1–10 + CPL-S01–S08 | Sesuai |
-| KU1 | SN-Dikti KU Butir 1 & 3 + CPL-KU01 | Sesuai |
-| KU2 | SN-Dikti KU Butir 4 & 6 + CPL-KU02, KU04 | Sesuai |
-| KU3 | SN-Dikti KU Butir 2,5,7,8,9 + CPL-KU03, KU05–KU08 | Sesuai |
-| P1 | KKNI Pengetahuan + CPL-P05 + IT2017 P1 | Fondasi Matematika & Sains Komputasi |
-| P2 | KKNI Pengetahuan + CPL-P01,P04,P09,P16 + IT2017 P2 | SI & Proses Bisnis |
-| P3 | KKNI Pengetahuan + CPL-P03,P06–P08 + IT2017 P2 | Infra, Cloud, Cyber & Governance |
-| P4 | KKNI Pengetahuan + CPL-P02,P10–P14 + IT2017 P1 | Software, Data & Platform |
-| KK1–KK6 | KKNI Keterampilan Khusus + CPL-K01–K17 + IT2017 KK1–KK3, @2 per peminatan | Sesuai peminatan P1/P2/P3
+| CPL-01 (S1) | SN-Dikti Sikap Butir 1–10 + CPL-S01–S08 | Sesuai |
+| CPL-02 (KU1) | SN-Dikti KU Butir 1 & 3 + CPL-KU01 | Sesuai |
+| CPL-03 (KU2) | SN-Dikti KU Butir 4 & 6 + CPL-KU02, KU04 | Sesuai |
+| CPL-04 (KU3) | SN-Dikti KU Butir 2,5,7,8,9 + CPL-KU03, KU05–KU08 | Sesuai |
+| CPL-05 (P1) | KKNI Pengetahuan + CPL-P05 + IT2017 P1 | Fondasi Matematika & Sains Komputasi |
+| CPL-06 (P2) | KKNI Pengetahuan + CPL-P01,P04,P09,P16 + IT2017 P2 | SI & Proses Bisnis |
+| CPL-07 (P3) | KKNI Pengetahuan + CPL-P03,P06–P08 + IT2017 P2 | Infra, Cloud, Cyber & Governance |
+| CPL-08 (P4) | KKNI Pengetahuan + CPL-P02,P10–P14 + IT2017 P1 | Software, Data & Platform |
+| CPL-09–CPL-14 | KKNI Keterampilan Khusus + CPL-K01–K17 + IT2017 KK1–KK3, @2 per peminatan | Sesuai peminatan P1/P2/P3 |
 
 ---
 # BAB VI — BAHAN KAJIAN DAN BODY OF KNOWLEDGE **[TERISI]**
@@ -338,7 +359,7 @@ Jangkar kurikulum: BK-IS03/BK-IT05 diampu STI-103 Arsitektur dan Organisasi STI 
 
 Matriks CPL↔21 BoK IS2020:
 
-| Kode BoK | Nomenklatur | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 | KK4 | KK5 | KK6 |
+| Kode BoK | Nomenklatur | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | BK-IS01 | Foundations of IS | | | | | | ✅ | | | ✅ | | | | ✅ | |
 | BK-IS02 | Data and Information Management | | | | | | | | ✅ | ✅ | ✅ | | | | |
@@ -364,7 +385,7 @@ Matriks CPL↔21 BoK IS2020:
 
 Matriks CPL↔15 BoK IT2017:
 
-| Kode BoK | Nomenklatur | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 | KK4 | KK5 | KK6 |
+| Kode BoK | Nomenklatur | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | BK-IT01 | IT Fundamentals | | | | | | | ✅ | | | | ✅ | | | |
 | BK-IT02 | Applied AI & Intelligent Tech | | | | | | | | | ✅ | | | | | |
@@ -386,11 +407,11 @@ Matriks CPL↔15 BoK IT2017:
 
 | Bahan Kajian | Tingkat Kedalaman | Tingkat Keluasan | Implikasi pada Mata Kuliah |
 |---|---|---|---|
-| Fondasi sains-komputasi (P1) | C3 Apply | Kalkulus, aljabar, matdis, statistika | STI-102, STI-204, STI-205, FST-408 |
-| SI & proses bisnis (P2) | C4 Analyze | BPMN 2.0, SDLC, Agile/Scrum, enterprise | STI-101, STI-306, STI-309, STI-523 |
-| Infra-cloud-cyber-governance (P3) | C4 Analyze, KK3-KK4 C5-C6 | TCP/IP, IaaS/PaaS/SaaS, CIA Triad, COBIT/ITIL/ISO 27001 | STI-310, STI-312, STI-417, STI-418/519, STB-501–703 |
-| Software-data-platform (P4-KK5) | C4 Analyze, C6 Create | Normalisasi, SQL/NoSQL, REST, microservices, WCAG | FST-102/203/207, STI-308/311/416/522/627, STC-501–703 |
-| AI/ML aplikatif (KK1-KK2) | C6 Create | Pipeline 5 tahap Dok. 016: data → model → integrasi → MLOps → smart service | STI-307/413/414/624/626, STI-415/520, STA-501–703 |
+| Fondasi sains-komputasi (CPL-05) | C3 Apply | Kalkulus, aljabar, matdis, statistika | STI-102, STI-204, STI-205, FST-408 |
+| SI & proses bisnis (CPL-06) | C4 Analyze | BPMN 2.0, SDLC, Agile/Scrum, enterprise | STI-101, STI-306, STI-309, STI-523 |
+| Infra-cloud-cyber-governance (CPL-07) | C4 Analyze, CPL-11–CPL-12 C5-C6 | TCP/IP, IaaS/PaaS/SaaS, CIA Triad, COBIT/ITIL/ISO 27001 | STI-310, STI-312, STI-417, STI-418/519, STB-501–703 |
+| Software-data-platform (CPL-08–CPL-13) | C4 Analyze, C6 Create | Normalisasi, SQL/NoSQL, REST, microservices, WCAG | FST-102/203/207, STI-308/311/416/522/625, STC-501–703 |
+| AI/ML aplikatif (CPL-09–CPL-10) | C6 Create | Pipeline 5 tahap Dok. 016: data → model → integrasi → MLOps → smart service | STI-307/413/414/624/726, STI-415/520, STA-501–703 |
 
 ---
 # BAB VII — PEMBENTUKAN MATA KULIAH DAN PENENTUAN BOBOT SKS **[TERISI]**
@@ -403,55 +424,109 @@ Dua jalur KPT: evaluasi MK berjalan (Tabel 5 KPT) dan pembentukan baru dari CPL 
 
 Ground truth K2025 dari Laporan SIAKAD: 56 MK / 146 SKS, sebaran 18-18-20-20-21-21-20-8, seluruhnya Wajib, nilai min C. Kategori ekivalensi: E1 Penuh 34 MK (alih nilai langsung), E2 Bersyarat 11 MK (uji penyetaraan), E3 Gabungan 8 MK (4 klaster peleburan G-1 s.d. G-4, efisiensi -7 SKS), E4 Pecah 1 MK, E5 Tanpa Padanan 2 MK (STI-423 Game Design & Gamifikasi Sosial, STI-638 Intelligent Signal Processing — status E5 dipertahankan, penghapusan sah, Dok. 026). Simulasi pengakuan: P1/P2 = 120 SKS, P3 = 117 SKS. Arah balik K2026←K2025: 114 dari 128 SKS wajib diakui (89,1%), defisit 14 SKS pada 5 MK baru; titik kritis Sem 1 (STI-103) dan Sem 3 (STI-312) sebagai prasyarat berantai. Tabel entri SIAKAD 57 baris konversi Dok. 024 §9.
 
+| No | Mata Kuliah Lama (K2025) | SKS | CPL yang Didukung (K2026) | Status | Tindak Lanjut |
+|:---:|---|:---:|---|---|---|
+| 1 | `STI-633` Sistem Pendukung Keputusan | 3 | CPL-09, CPL-10 | Dipertahankan (**E1**) | Padanan `STA-501` pada Peminatan P1 (Sem 5); diakui penuh hanya bila mahasiswa memilih P1, selain itu menjadi kredit bebas |
+| 2 | `STI-529` Keamanan Jaringan dan Forensik Digital | 3 | CPL-11, CPL-12 | Dipertahankan (**E1**) | Padanan `STB-501` pada Peminatan P2 (Sem 5); diakui penuh hanya bila mahasiswa memilih P2, selain itu menjadi kredit bebas |
+| 3 | `STI-316` Multimedia Interaktif + `STI-531` Augmented Reality dan Virtual Reality | 2 + 2 | CPL-13 | Digabung (**E3** / klaster G-4) | Dilebur menjadi `STC-701` Media Imersif & Pengembangan XR pada Peminatan P3 (Sem 7); efisiensi –1 SKS |
+| 4 | `STI-101` Pengantar Sistem dan Teknologi Informasi | 3 | CPL-02, CPL-06 | Dipecah (**E4**) | Dipecah menjadi `STI-101` (2 SKS, alih nilai langsung) + `FST-101` Dasar Teknologi Digital (2 SKS, wajib uji penyetaraan) |
+| 5 | `STI-423` Game Design dan Gamifikasi Sosial | 3 | — (tidak ada CPL K2026) | Dihapus (**E5**) | Di luar positioning "Integrator AI"; 14 CPL K2026 tidak memuat gamifikasi. Diakui sebagai kredit bebas 3 SKS |
+
+> Tabel di atas memuat satu baris representatif untuk tiap kategori ekivalensi E1–E5. **Matriks lengkap 56 MK K2025→K2026 tersedia pada Dok. 024 §2–§9** dan tidak disalin ke naskah ini.
+
 ## 7.3 Pembentukan Mata Kuliah Baru — sumber Dok. 004, Dok. 005
 
-18 MK baru K2026 (5 wajib/14 SKS + 13 elektif): STI-103 Arsitektur dan Organisasi STI (Sem 1, 3 SKS, ganti Logika lama); STI-204 Matematika Diskrit dan Logika (Sem 2, 3 SKS, terpadu proposisi & boolean); STI-312 Jaringan Komputer (Sem 3, 3 SKS, fondasi IoT/Cloud/Security); STI-418 Dasar Keamanan Informasi (Sem 4, 2 SKS); STI-727 Smart City & Pemerintahan Digital (Sem 6, 2 SKS); plus 13 elektif peminatan STA/STB/STC. Mekanisme: CPL dibebankan + BK → MK → SKS proporsional; 20 MK +P praktikum; Case Method/PjBL untuk IKU 7.
+19 MK baru K2026 tanpa padanan K2025: **5 MK wajib (14 SKS)** dan **14 MK elektif peminatan (42 SKS)**. Kelima MK wajib baru wajib ditempuh mahasiswa transisi (Dok. 024 §6.1). Mekanisme: CPL dibebankan + BK → MK → SKS proporsional; 20 MK +P praktikum; Case Method/PjBL untuk IKU 7.
 
-## 7.4 Daftar Mata Kuliah — sumber verbatim Dok. 005 §1 (55 ditempuh / 67 ditawarkan)
+| No | CPL yang Dibebankan | Bahan Kajian | Mata Kuliah | SKS | Alasan Pembentukan |
+|:---:|---|---|---|:---:|---|
+| 1 | CPL-05, CPL-07, CPL-02 | BK-IS03 *IT Infrastructure & Networking*; BK-IT05 | `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi (Sem 1) | 3 | **Gap fondasi kritis K2025.** K2025 tidak mengajarkan organisasi komputer, hierarki memori, maupun representasi data tingkat mesin. Prasyarat berantai `STI-204`, `STI-310`, `STI-312` |
+| 2 | CPL-02, CPL-06 | BK-IT02 *Applied AI & Intelligent Technologies* | `FST-204` Pengantar Kecerdasan Artifisial & Data (Sem 2) | 2 | Pintu masuk pipeline AI 5 tahap (Dok. 016). K2025 baru menyentuh AI pada Sem 4 tanpa MK pengantar konseptual |
+| 3 | CPL-07, CPL-11 | BK-IS03 *IT Infrastructure & Networking* | `STI-312` Jaringan Komputer (Sem 3, +P) | 3 | **Gap fondasi kritis K2025.** K2025 melompat langsung ke keamanan jaringan tanpa MK jaringan komputer dasar. Prasyarat wajib `STI-417`, `STI-418`, `STI-521`, `STB-501` |
+| 4 | CPL-07, CPL-11, CPL-12 | BK-IS03; BK-IS07 *IT Governance* | `STI-519` Keamanan Informasi Lanjut (Sem 5) | 3 | Penguatan jenjang keamanan bertingkat (dasar Sem 4 → lanjut Sem 5) agar CPL-12 terpuaskan pada jalur wajib, tidak hanya elektif |
+| 5 | CPL-01, CPL-02–CPL-04, CPL-09–CPL-14 | Lintas BoK (BK-IS01 s.d. BK-IS19) | `FST-610` Capstone Project FSTI (Sem 6, +P) | 3 | **Wahana asesmen terintegrasi 10 dari 14 CPL** (Dok. 011 Sheet 5). K2025 tidak memiliki proyek integratif selain Skripsi |
+| | | | **Total MK wajib baru** | **14** | **Defisit minimum yang wajib ditempuh seluruh mahasiswa transisi** |
 
-Kelompok MKWU (8 MK / 13 SKS): MKU-101 Agama I (2, Sem 1); MKU-102 Pancasila (2, Sem 1); MKU-103 Bahasa Indonesia (2, Sem 1); MKU-204 Kewirausahaan I (2, Sem 2); MKU-405 Kewarganegaraan (2, Sem 4); MKU-406 Agama II (0, Sem 4, kebijakan UWG); MKU-507 KPM (3 +Praktik, Sem 5, syarat ≥80 SKS); MKU-508 Kewirausahaan II (0, Sem 5, kebijakan UWG).
+> **Catatan koreksi terhadap draf sebelumnya.** `STI-204` Matematika Diskrit dan Logika adalah **E3 / klaster G-1** (lebur dari `STI-103` Logika Informatika + `STI-205` Matematika Diskrit), `STI-418` Dasar Keamanan Informasi adalah **E1** (dari `STI-313`), dan `STI-727` Smart City & Pemerintahan Digital adalah **E1** (dari `STI-637`) — ketiganya bukan MK baru. Sumber: Dok. 024 §2 dan §6.1.
 
-Kelompok FSTI (13 MK / 36 SKS): FST-101 Dasar Teknologi Digital (2, Sem 1); FST-102 Algoritma dan Pemrograman (3 +P, Sem 1); FST-203 Struktur Data dan Algoritma (3 +P, Sem 2, prasyarat FST-102); FST-204 Pengantar Kecerdasan Artifisial & Data (2, Sem 2, FST-101); FST-205 Basic English for IT (2, Sem 2); FST-206 Etika Profesi & Hukum Digital (2, Sem 2); FST-207 Sistem Basis Data (3 +P, Sem 2, FST-102); FST-408 Probabilitas dan Statistika (3, Sem 4, STI-102); FST-611 Metodologi Penelitian (2, Sem 6, ≥76 SKS); FST-610 Capstone Project FSTI (3 Proyek, Sem 6, STI-523 + ≥100 SKS); FST-612 PKL (3 Magang, Sem 6, ≥100 SKS); FST-613 Pra-Skripsi/Seminar Proposal (2 Seminar, Sem 6, FST-611 + ≥100 SKS); FST-714 Skripsi/Tugas Akhir (6 Mandiri, Sem 8, FST-613 + ≥120 SKS).
+## 7.4 Daftar Mata Kuliah — sumber verbatim Dok. 005 §1 (55 MK ditempuh / 67 MK ditawarkan)
 
-Kelompok Core STI (28 MK / 79 SKS): STI-101 Pengantar Sistem dan TI (2, Sem 1); STI-102 Kalkulus (3, Sem 1); STI-103 Arsitektur dan Organisasi STI (3, Sem 1); STI-204 Matematika Diskrit dan Logika (3, Sem 2, STI-103); STI-205 Aljabar Linear dan Matriks (3, Sem 2, STI-102); STI-306 Analisis dan Perancangan SI (3, Sem 3, STI-101 + FST-207); STI-307 Sistem Cerdas (2, Sem 3, STI-204 + FST-204); STI-308 UI/UX Design & Prototyping (3 +P, Sem 3, FST-101); STI-309 Rekayasa Perangkat Lunak (3, Sem 3, FST-203); STI-310 Sistem Operasi (3, Sem 3, STI-103); STI-311 Web Front End Development (3 +P, Sem 3, FST-102); STI-312 Jaringan Komputer (3 +P, Sem 3, STI-103); STI-413 Machine Learning (3 +P, Sem 4, STI-205 + STI-307); STI-414 Pengantar NLP & Information Retrieval (2 +P, Sem 4, STI-307); STI-415 Data Warehouse & BI (3 +P, Sem 4, FST-207); STI-416 Web Back End Development (3 +P, Sem 4, FST-207 + STI-311); STI-417 Komputasi Awan (3, Sem 4, STI-312 + STI-310); STI-418 Dasar Keamanan Informasi (2, Sem 4, STI-312); STI-519 Keamanan Informasi Lanjut (3, Sem 5, STI-418); STI-520 Data Mining & Visualisasi Data (3 +P, Sem 5, STI-413 + STI-415); STI-521 Internet of Things (3 +P, Sem 5, STI-312 + STI-310); STI-522 Pemrograman Aplikasi Mobile (3 +P, Sem 5, STI-311 + STI-416); STI-523 Manajemen Proyek TI (3, Sem 5, STI-306 + STI-309); STI-726 Deep Learning & Neural Networks (3 +P, Sem 6, STI-413); STI-727 Digital Platform Engineering (3 +P, Sem 6, STI-416); STI-726 Integrasi Layanan Cerdas Berbasis AI (3 +P, Sem 7, STI-413 + STI-416); STI-727 Smart City & Pemerintahan Digital (2, Sem 7, STI-521); STI-728 Inovasi Teknologi dan Startup Digital (3 +P, Sem 7, STI-727 + MKU-204).
-
-Kelompok Elektif (18 ditawarkan, ditempuh 6 MK / 18 SKS): P1 — STA-501 Decision Support Systems (3 +P, Sem 5, STI-307); STA-601 Rekayasa Big Data dan Komputasi Terdistribusi (3 +P, Sem 6, FST-207 + STI-415); STA-602 Intelligent Agent Systems (3 +P, Sem 7, STI-307); STA-701 MLOps and AI Pipeline (3 +P, Sem 7, STI-413 + STI-726); STA-702 Conversational AI and Intelligent Assistant (3 +P, Sem 7, STI-413 + STI-416); STA-703 Smart Surveillance and IoT Analytics (3 +P, Sem 7, STI-726 + STI-521). P2 — STB-501 Network Security and Digital Forensics (3 +P, Sem 5, STI-312 + STI-418); STB-601 Cloud Architecture & DevOps (3 +P, Sem 6, STI-417); STB-602 Cybersecurity Risk Management (3 Teori, Sem 7, STI-418); STB-701 IT Governance & Compliance COBIT 2019 (3 Teori, Sem 7, STI-101); STB-702 IT Service Management ITIL 4 (3 Teori, Sem 7, STI-101); STB-703 Enterprise Architecture TOGAF (3 Teori, Sem 7, STI-306). P3 — STC-501 User Experience Research & Design (3 +P, Sem 5, STI-308); STC-601 Rekayasa & Otomasi Proses Bisnis BPA (3 +P, Sem 6, STI-306); STC-602 Rekayasa Aplikasi Industri Vertikal FinTech & EdTech (3 +P, Sem 7, STI-416); STC-701 Immersive Media & XR Development (3 +P, Sem 7, STI-311); STC-702 SaaS Architecture & Multi-Tenancy (3 +P, Sem 7, STI-416); STC-703 Digital Product Management & Agile Practices (3 Teori, Sem 7, STI-523). Mahasiswa menempuh 1 paket penuh (1 di Sem 5, 1 di Sem 6, 4 di Sem 7).
-
-18 MK baru K2026 (5 wajib/14 SKS + 13 elektif). Penuh Dok. 004–005.
-
-## 7.4 Daftar Mata Kuliah (55 ditempuh / 67 ditawarkan) — sumber verbatim Dok. 005 §1
+Paket yang ditempuh mahasiswa: **55 MK / 146 SKS** (8 MKWU 13 SKS + 13 FSTI 36 SKS + 28 Core STI 79 SKS + 6 Elektif 18 SKS). Portofolio yang ditawarkan: **67 MK / 182 SKS** (18 MK elektif ditawarkan, diambil 6 MK / 18 SKS). Keterangan Jenis MK: `Teori`, `+P` (teori + praktikum), `Praktik`, `Proyek`, `Magang`, `Seminar`, `Mandiri`, `Elektif`.
 
 | No | Kode MK | Nama Mata Kuliah | SKS | Semester | Jenis MK | Prasyarat |
-|---|---|---|---|---|---|---|
+|---:|:---:|---|:---:|:---:|:---:|---|
 | 1 | MKU-101 | Agama I | 2 | 1 | Teori | — |
 | 2 | MKU-102 | Pancasila | 2 | 1 | Teori | — |
 | 3 | MKU-103 | Bahasa Indonesia | 2 | 1 | Teori | — |
-| 4 | FST-101 | Dasar Teknologi Digital | 2 | 1 | Teori | — |
-| 5 | FST-102 | Algoritma dan Pemrograman | 3 | 1 | +P | — |
-| 6 | STI-101 | Pengantar Sistem dan TI | 2 | 1 | Teori | — |
-| 7 | STI-102 | Kalkulus (K2026) | 3 | 1 | Teori | — |
-| 8 | STI-103 | Arsitektur dan Organisasi STI (K2026) | 3 | 1 | Teori | — |
-| — | Sem 1 total | 19 SKS (max 20) | 19 | 1 | — | — |
-| — | Sem 2 total | Tepat 20 SKS (SD-Algo, OOP, Basis Data, Matdis-Logika, KWU I, Etika) | 20 | 2 | — | Dok. 005 |
-| — | Sem 3 total | OS STI-310 + Jaringan STI-312 + APSI + RPL + UIUX + Web Front | 20 | 3 | — | Dok. 005 |
-| — | Sem 4 total | ML + DW/BI + Web Back + Cloud + Keamanan 2 SKS + KWNegaraan | 21 | 4 | — | Dok. 005 |
-| — | Sem 5 total | IoT + Mobile + Keamanan Lanjut + KPM 3 SKS + Peminatan-1 | 21 | 5 | — | Dok. 005 |
-| — | Sem 6 total | Deep Learning + Smart AI + Smart City 2 SKS + Platform + Peminatan 2-3 | 19 | 6 | — | Dok. 005 |
-| — | Sem 7 total | Startup + Capstone 3 + PKL 3 + Pra-Skripsi 2 + Peminatan 4-6 | 20 | 7 | — | Dok. 005 |
-| — | Sem 8 total | Skripsi / 4 Opsi Non-Skripsi | 6 | 8 | Mandiri | FST-613, ≥120 SKS |
+| 4 | MKU-204 | Kewirausahaan I | 2 | 2 | Teori | — |
+| 5 | MKU-405 | Kewarganegaraan | 2 | 4 | Teori | — |
+| 6 | MKU-406 | Agama II | 0 | 4 | Teori | — |
+| 7 | MKU-507 | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | 5 | Praktik | ≥ 80 SKS |
+| 8 | MKU-508 | Kewirausahaan II | 0 | 5 | Teori | — |
+| 9 | FST-101 | Dasar Teknologi Digital | 2 | 1 | Teori | — |
+| 10 | FST-102 | Algoritma dan Pemrograman | 3 | 1 | +P | — |
+| 11 | FST-203 | Struktur Data dan Algoritma | 3 | 2 | +P | FST-102 |
+| 12 | FST-204 | Pengantar Kecerdasan Artifisial & Data | 2 | 2 | Teori | FST-101 |
+| 13 | FST-205 | Bahasa Inggris Dasar untuk TI | 2 | 2 | Teori | — |
+| 14 | FST-206 | Etika Profesi & Hukum Digital | 2 | 2 | Teori | — |
+| 15 | FST-207 | Sistem Basis Data | 3 | 2 | +P | FST-102 |
+| 16 | FST-408 | Probabilitas dan Statistika | 3 | 4 | Teori | STI-102 |
+| 17 | FST-610 | Capstone Project FSTI | 3 | 6 | Proyek | STI-523, ≥ 100 SKS |
+| 18 | FST-611 | Metodologi Penelitian | 2 | 6 | Teori | ≥ 76 SKS |
+| 19 | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | 6 | Magang | ≥ 100 SKS |
+| 20 | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | 6 | Seminar | FST-611 (bersamaan), ≥ 100 SKS |
+| 21 | FST-714 | Skripsi / Tugas Akhir | 6 | 8 | Mandiri | FST-613, ≥ 120 SKS |
+| 22 | STI-101 | Pengantar Sistem dan Teknologi Informasi | 2 | 1 | Teori | — |
+| 23 | STI-102 | Kalkulus | 3 | 1 | Teori | — |
+| 24 | STI-103 | Arsitektur dan Organisasi Sistem Teknologi Informasi | 3 | 1 | Teori | — |
+| 25 | STI-204 | Matematika Diskrit dan Logika | 3 | 2 | Teori | STI-103 |
+| 26 | STI-205 | Aljabar Linear dan Matriks | 3 | 2 | Teori | STI-102 |
+| 27 | STI-306 | Analisis dan Perancangan Sistem Informasi | 3 | 3 | Teori | STI-101, FST-207 |
+| 28 | STI-307 | Sistem Cerdas | 2 | 3 | Teori | STI-204, FST-204 |
+| 29 | STI-308 | Desain & Prototyping UI/UX | 3 | 3 | +P | FST-101 |
+| 30 | STI-309 | Rekayasa Perangkat Lunak | 3 | 3 | Teori | FST-203 |
+| 31 | STI-310 | Sistem Operasi | 3 | 3 | Teori | STI-103 |
+| 32 | STI-311 | Pengembangan Web Front End | 3 | 3 | +P | FST-102 |
+| 33 | STI-312 | Jaringan Komputer | 3 | 3 | +P | STI-103 |
+| 34 | STI-413 | Pembelajaran Mesin | 3 | 4 | +P | STI-205, STI-307 |
+| 35 | STI-414 | Pengantar NLP & Temu Balik Informasi | 2 | 4 | +P | STI-307 |
+| 36 | STI-415 | Gudang Data & Kecerdasan Bisnis | 3 | 4 | +P | FST-207 |
+| 37 | STI-416 | Pengembangan Web Back End | 3 | 4 | +P | FST-207, STI-311 |
+| 38 | STI-417 | Komputasi Awan | 3 | 4 | Teori | STI-312, STI-310 |
+| 39 | STI-418 | Dasar Keamanan Informasi | 2 | 4 | Teori | STI-312 |
+| 40 | STI-519 | Keamanan Informasi Lanjut | 3 | 5 | Teori | STI-418 |
+| 41 | STI-520 | Penambangan Data & Visualisasi Data | 3 | 5 | +P | STI-413, STI-415 |
+| 42 | STI-521 | Internet untuk Segala (IoT) | 3 | 5 | +P | STI-312, STI-310 |
+| 43 | STI-522 | Pemrograman Aplikasi Mobile | 3 | 5 | +P | STI-311, STI-416 |
+| 44 | STI-523 | Manajemen Proyek TI | 3 | 5 | Teori | STI-306, STI-309 |
+| 45 | STI-624 | Pembelajaran Mendalam & Jaringan Saraf | 3 | 6 | +P | STI-413 |
+| 46 | STI-625 | Rekayasa Platform Digital | 3 | 6 | +P | STI-416 |
+| 47 | STI-726 | Integrasi Layanan Cerdas Berbasis AI | 3 | 7 | +P | STI-413, STI-416 |
+| 48 | STI-727 | Smart City & Pemerintahan Digital | 2 | 7 | Teori | STI-521 |
+| 49 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | 7 | +P | STI-625, MKU-204 |
+| 50 | STA/STB/STC-501 | MK Pilihan Peminatan 1 | 3 | 5 | Elektif | Lihat §8.6 |
+| 51 | STA/STB/STC-601 | MK Pilihan Peminatan 2 | 3 | 6 | Elektif | Lihat §8.6 |
+| 52 | STA/STB/STC-602 | MK Pilihan Peminatan 3 | 3 | 7 | Elektif | Lihat §8.6 |
+| 53 | STA/STB/STC-701 | MK Pilihan Peminatan 4 | 3 | 7 | Elektif | Lihat §8.6 |
+| 54 | STA/STB/STC-702 | MK Pilihan Peminatan 5 | 3 | 7 | Elektif | Lihat §8.6 |
+| 55 | STA/STB/STC-703 | MK Pilihan Peminatan 6 | 3 | 7 | Elektif | Lihat §8.6 |
+| **TOTAL** | — | **55 Mata Kuliah Paket Ditempuh** | **146** | — | — | — |
 
-Daftar 55 baris penuh dan 18 elektif (ambil 6) lihat Dok. 005 §1–3.
+Mahasiswa menempuh **1 paket peminatan penuh (6 MK / 18 SKS)**: 1 MK di Semester 5, 1 MK di Semester 6, dan 4 MK di Semester 7. Rincian kode, nama, tipe, dan prasyarat per jalur peminatan lihat §8.6 serta Dok. 005 §1.4.
 
 ## 7.5 Rekapitulasi Mata Kuliah
 
 | Kelompok Mata Kuliah | Jumlah MK | Total SKS |
-|---|---|---|
-| MKWU | 8 | 13 |
-| FSTI | 13 | 36 |
-| Core STI | 28 | 79 |
-| Elektif ditempuh | 6 | 18 |
-| **Paket ditempuh** | **55** | **146** |
-| Portofolio ditawarkan | 67 | 182 |
+|---|:---:|:---:|
+| Mata Kuliah Wajib Universitas | 8 | 13 |
+| Mata Kuliah Wajib Fakultas (di luar Tugas Akhir) | 12 | 30 |
+| Mata Kuliah Wajib Program Studi | 28 | 79 |
+| Mata Kuliah Pilihan/Konsentrasi | 6 | 18 |
+| MBKM | 0 | 0 |
+| Tugas Akhir/Skripsi | 1 | 6 |
+| **Total (paket ditempuh)** | **55** | **146** |
+
+> **Catatan pengelompokan.** `FST-714` Skripsi / Tugas Akhir (6 SKS) dipisah dari baris Mata Kuliah Wajib Fakultas agar neraca tidak menghitungnya dua kali; jumlah MK wajib fakultas tetap 13 MK / 36 SKS (12 MK / 30 SKS + `FST-714`). Baris MBKM bernilai 0 karena K2026 tidak memiliki MK MBKM tersendiri — kegiatan MBKM Semester 6–7 dikonversi menggantikan MK wajib dan MK peminatan yang sudah terhitung pada baris lain. **Portofolio yang ditawarkan: 67 MK / 182 SKS** (18 MK elektif ditawarkan, mahasiswa mengambil 6 MK / 18 SKS).
 
 ---
 # BAB VIII — MATRIKS KURIKULUM, PETA KURIKULUM, DAN MASA TEMPUH **[TERISI]**
@@ -546,8 +621,8 @@ Kumulatif 101 SKS.
 
 | No | Kode MK | Mata Kuliah | SKS | Jenis MK | Prasyarat |
 |---|---|---|---|---|---|
-| 1 | STI-726 | Deep Learning & Neural Networks | 3 | +P | STI-413 |
-| 2 | STI-727 | Digital Platform Engineering | 3 | +P | STI-416 |
+| 1 | STI-624 | Pembelajaran Mendalam & Jaringan Saraf | 3 | +P | STI-413 |
+| 2 | STI-625 | Rekayasa Platform Digital | 3 | +P | STI-416 |
 | 3 | FST-610 | Capstone Project FSTI | 3 | Proyek | STI-523, ≥100 SKS |
 | 4 | FST-611 | Metodologi Penelitian | 2 | Teori | ≥76 SKS |
 | 5 | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | Magang | ≥100 SKS |
@@ -563,7 +638,7 @@ Kumulatif 120 SKS.
 |---|---|---|---|---|---|
 | 1 | STI-726 | Integrasi Layanan Cerdas Berbasis AI | 3 | +P | STI-413, STI-416 |
 | 2 | STI-727 | Smart City & Pemerintahan Digital (K2026) | 2 | Teori | STI-521 |
-| 3 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | +P | STI-727, MKU-204 |
+| 3 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | +P | STI-625, MKU-204 |
 | 4 | STA-602 / STB-602 / STC-602 | MK Pilihan Peminatan-3 (satu jalur) | 3 | Elektif | Lihat prasyarat peminatan |
 | 5–7 | STA-701/702/703 atau STB-701/702/703 atau STC-701/702/703 | MK Pilihan Peminatan-4, 5, 6 (3 MK) | 9 | Elektif | Sesuai jalur |
 | | **Total Semester 7** | | **20** | | |
@@ -593,65 +668,65 @@ Kumulatif 146 SKS.
 | 8 | 6 |
 | **Total** | **146** |
 
-## 8.4 Matriks CPL dengan Mata Kuliah — sumber Dok. 004 §3–§4, T29 Template (matriks penuh 55x14 di Lampiran 1; pola per tahap di bawah verbatim)
+## 8.4 Matriks CPL dengan Mata Kuliah — sumber Dok. 004 §3–§4, T29 Template (matriks penuh 55×14 di Lampiran 17; pola per tahap di bawah verbatim)
 
-Matriks penuh 55×14 tersedia di Lampiran 1. Pola pemetaan CPL per tahap perkembangan kurikulum disajikan pada tabel di bawah ini:
+Matriks penuh 55×14 tersedia di Lampiran 17. Pola pemetaan CPL per tahap perkembangan kurikulum disajikan pada tabel di bawah ini:
 
 ### Tahap I — Fondasi Sem 1–2 (Introduce)
 
 | Kode MK | Nama Mata Kuliah | CPL yang Dibebankan | Keterangan |
 |---|---|---|---|
-| STI-101 | Pengantar Sistem dan TI | P2, KU1 | Pengantar konsep SI |
-| STI-102 | Kalkulus | P1 | Fondasi matematis |
-| STI-103 | Arsitektur dan Organisasi STI | P1, P3, KU1 | MK baru K2026; prasyarat berantai |
-| STI-204 | Matematika Diskrit dan Logika | P1, KU1 | MK baru K2026; prasyarat STI-103 |
-| STI-205 | Aljabar Linear dan Matriks | P1 | Fondasi ML/AI |
-| FST-102 | Algoritma dan Pemrograman | P4, KU1 | Fondasi pemrograman |
-| FST-203 | Struktur Data dan Algoritma | P4 | Algoritma lanjut |
-| FST-204 | Pengantar Kecerdasan Artifisial & Data | P3 | Pengantar AI |
-| FST-206 | Etika Profesi & Hukum Digital | S1 | Fondasi sikap profesional |
-| FST-207 | Sistem Basis Data | P4 | Fondasi data & platform |
-| MKU-101/102/103 | Agama I, Pancasila, Bahasa Indonesia | S1, KU2, KU3 | MKWU wajib nasional |
-| MKU-204 | Kewirausahaan I | S1, KU2, KU3 | Fondasi technopreneurship |
-| **Total** | **12 MK Fondasi** | CPL utama: **S1, KU1–KU3, P1, P3, P4** | |
+| STI-101 | Pengantar Sistem dan TI | CPL-06, CPL-02 | Pengantar konsep SI |
+| STI-102 | Kalkulus | CPL-05 | Fondasi matematis |
+| STI-103 | Arsitektur dan Organisasi STI | CPL-05, CPL-07, CPL-02 | MK baru K2026; prasyarat berantai |
+| STI-204 | Matematika Diskrit dan Logika | CPL-05, CPL-02 | MK baru K2026; prasyarat STI-103 |
+| STI-205 | Aljabar Linear dan Matriks | CPL-05 | Fondasi ML/AI |
+| FST-102 | Algoritma dan Pemrograman | CPL-08, CPL-02 | Fondasi pemrograman |
+| FST-203 | Struktur Data dan Algoritma | CPL-08 | Algoritma lanjut |
+| FST-204 | Pengantar Kecerdasan Artifisial & Data | CPL-07 | Pengantar AI |
+| FST-206 | Etika Profesi & Hukum Digital | CPL-01 | Fondasi sikap profesional |
+| FST-207 | Sistem Basis Data | CPL-08 | Fondasi data & platform |
+| MKU-101/102/103 | Agama I, Pancasila, Bahasa Indonesia | CPL-01, CPL-03, CPL-04 | MKWU wajib nasional |
+| MKU-204 | Kewirausahaan I | CPL-01, CPL-03, CPL-04 | Fondasi technopreneurship |
+| **Total** | **12 MK Fondasi** | CPL utama: **CPL-01, CPL-02–CPL-04, CPL-05, CPL-07, CPL-08** | |
 
 ### Tahap II — Inti Sem 3–4 (Reinforce)
 
 | Kode MK | Nama Mata Kuliah | CPL yang Dibebankan | Keterangan |
 |---|---|---|---|
-| STI-306 | Analisis dan Perancangan SI | P2, KK5 | Desain sistem informasi |
-| STI-307 | Sistem Cerdas | KK1 | AI terapan |
-| STI-308 | UI/UX Design & Prototyping | P4, KK5 | Platform & pengalaman pengguna |
-| STI-309 | Rekayasa Perangkat Lunak | P2 | Proses rekayasa |
-| STI-310 & STI-312 | Sistem Operasi & Jaringan Komputer | P3, KK3 | Fondasi infrastruktur |
-| STI-311 & STI-416 | Web Front End & Web Back End Dev. | P4, KK5 | Fondasi platform digital |
-| STI-413 & STI-414 | Machine Learning & Pengantar NLP | KK1, KK2 | AI/ML inti |
-| STI-415 & STI-520 | Data Warehouse & Data Mining | KK2 | Analitik & intelijen data |
-| STI-417 | Komputasi Awan | P3, KK3 | Cloud infrastructure |
-| STI-418 | Dasar Keamanan Informasi | P3, KK3 | MK baru K2026; security baseline |
-| FST-408 | Probabilitas dan Statistika | P1 | Fondasi statistika ML |
-| **Total** | **11 MK Inti** | CPL utama: **P1–P4, KK1–KK3, KK5** | |
+| STI-306 | Analisis dan Perancangan SI | CPL-06, CPL-13 | Desain sistem informasi |
+| STI-307 | Sistem Cerdas | CPL-09 | AI terapan |
+| STI-308 | UI/UX Design & Prototyping | CPL-08, CPL-13 | Platform & pengalaman pengguna |
+| STI-309 | Rekayasa Perangkat Lunak | CPL-06 | Proses rekayasa |
+| STI-310 & STI-312 | Sistem Operasi & Jaringan Komputer | CPL-07, CPL-11 | Fondasi infrastruktur |
+| STI-311 & STI-416 | Web Front End & Web Back End Dev. | CPL-08, CPL-13 | Fondasi platform digital |
+| STI-413 & STI-414 | Machine Learning & Pengantar NLP | CPL-09, CPL-10 | AI/ML inti |
+| STI-415 & STI-520 | Data Warehouse & Data Mining | CPL-10 | Analitik & intelijen data |
+| STI-417 | Komputasi Awan | CPL-07, CPL-11 | Cloud infrastructure |
+| STI-418 | Dasar Keamanan Informasi | CPL-07, CPL-11 | MK baru K2026; security baseline |
+| FST-408 | Probabilitas dan Statistika | CPL-05 | Fondasi statistika ML |
+| **Total** | **11 MK Inti** | CPL utama: **CPL-05–CPL-08, CPL-09–CPL-11, CPL-13** | |
 
 ### Tahap III — Spesialisasi & Mastery Sem 5–8
 
 | Kode MK | Nama Mata Kuliah | CPL yang Dibebankan | Keterangan |
 |---|---|---|---|
-| STI-519 | Keamanan Informasi Lanjut | KK3 | Security lanjut |
-| STI-521 | Internet of Things | KK3 | Smart systems |
-| STI-522 | Pemrograman Aplikasi Mobile | KK5 | Platform mobile |
-| STI-523 | Manajemen Proyek TI | P2, KK6 | IT project management |
-| STI-726 & STI-726 | Integrasi AI & Deep Learning | KK1 | AI integratif — positioning SISTEKIN |
-| STI-727 | Smart City & Pemerintahan Digital | KK3 | MK baru K2026; smart systems |
-| STI-727 | Digital Platform Engineering | KK5 | Platform engineering |
-| STI-728 | Inovasi Teknologi & Startup Digital | KK6 | Technopreneurship |
-| STA-501–703 | Peminatan P1: Integrated Smart Systems | KK1, KK2 | 6 MK elektif — PL-1 |
-| STB-501–703 | Peminatan P2: Cloud Infra & Cybersecurity | KK3, KK4 | 6 MK elektif — PL-2 |
-| STC-501–703 | Peminatan P3: Digital Platform Eng. | KK5, KK6* | 6 MK elektif — PL-3/PL-4; *KK6 pada STC-703 |
-| MKU-507 | Kuliah Pengabdian Masyarakat (KPM) | S1, KU1–3 | MBKM wajib |
-| FST-610 | Capstone Project FSTI | S1, KU1–3, KK1–6 | Proyek lintas peminatan |
-| FST-612 | Praktik Kerja Lapangan (PKL) | S1, KU1–3 | Magang industri |
+| STI-519 | Keamanan Informasi Lanjut | CPL-11 | Security lanjut |
+| STI-521 | Internet of Things | CPL-11 | Smart systems |
+| STI-522 | Pemrograman Aplikasi Mobile | CPL-13 | Platform mobile |
+| STI-523 | Manajemen Proyek TI | CPL-06, CPL-14 | IT project management |
+| STI-726 & STI-624 | Integrasi AI & Deep Learning | CPL-09 | AI integratif — positioning SISTEKIN |
+| STI-727 | Smart City & Pemerintahan Digital | CPL-11 | MK baru K2026; smart systems |
+| STI-625 | Rekayasa Platform Digital | CPL-13 | Platform engineering |
+| STI-728 | Inovasi Teknologi & Startup Digital | CPL-14 | Technopreneurship |
+| STA-501–703 | Peminatan P1: Integrated Smart Systems | CPL-09, CPL-10 | 6 MK elektif — PL-1 |
+| STB-501–703 | Peminatan P2: Cloud Infra & Cybersecurity | CPL-11, CPL-12 | 6 MK elektif — PL-2 |
+| STC-501–703 | Peminatan P3: Digital Platform Eng. | CPL-13, CPL-14* | 6 MK elektif — PL-3/PL-4; *CPL-14 pada STC-703 |
+| MKU-507 | Kuliah Pengabdian Masyarakat (KPM) | CPL-01, CPL-02–CPL-04 | MBKM wajib |
+| FST-610 | Capstone Project FSTI | CPL-01, CPL-02–CPL-04, CPL-09–CPL-14 | Proyek lintas peminatan |
+| FST-612 | Praktik Kerja Lapangan (PKL) | CPL-01, CPL-02–CPL-04 | Magang industri |
 | FST-613 & FST-714 | Pra-Skripsi & Skripsi / Tugas Akhir | Seluruh 14 CPL | Sesuai jalur TA yang dipilih |
-| **Total** | **15 MK Spesialisasi + 18 Elektif** | CPL utama: **S1, KU1–3, KK1–KK6** (semua 14 CPL terpenuhi) | |
+| **Total** | **15 MK Spesialisasi + 18 Elektif** | CPL utama: **CPL-01, CPL-02–CPL-04, CPL-09–CPL-14** (semua 14 CPL terpenuhi) | |
 
 ## 8.5 Peta Kurikulum
 
@@ -755,13 +830,14 @@ flowchart BT
     STI416 --> STI522
     STI306 --> STI523
     STI309 --> STI523
-    STI413 --> STA501
+    STI307 --> STA501
+    STI312 --> STB501
     STI418 --> STB501
     STI308 --> STC501
 
     subgraph S6 ["Semester 6: Capstone FSTI, PKL, Pra-Skripsi & Deep Learning"]
-        STI626["STI-726<br/>Deep Learning & NN (3)"]
-        STI627["STI-727<br/>Platform Engineering (3)"]
+        STI624["STI-624<br/>Deep Learning & NN (3)"]
+        STI625["STI-625<br/>Platform Engineering (3)"]
         FST611["FST-611<br/>Metodologi Penelitian (2)"]
         FST610["FST-610<br/>Capstone Project FSTI (3)"]
         FST612["FST-612<br/>Praktik Kerja Lapangan (3)"]
@@ -771,20 +847,19 @@ flowchart BT
         STC601["STC-601 (P3)<br/>BPA & BPMN (3)"]
     end
 
-    STI413 --> STI626
-    STI416 --> STI627
-    STI417 --> STI627
-    FST408 --> FST611
+    STI413 --> STI624
+    STI416 --> STI625
     STI523 --> FST610
     FST611 --> FST613
+    FST207 --> STA601
     STI415 --> STA601
     STI417 --> STB601
     STI306 --> STC601
 
     subgraph S7 ["Semester 7: Integrasi AI, Smart City, Startup & Peminatan Lanjut"]
         STI728["STI-728<br/>Inovasi & Startup (3)"]
-        STI624["STI-726<br/>Integrasi Layanan AI (3)"]
-        STI625["STI-727<br/>Smart City & Pem Dig (2)"]
+        STI726["STI-726<br/>Integrasi Layanan AI (3)"]
+        STI727["STI-727<br/>Smart City & Pem Dig (2)"]
         STA602["STA-602 (P1)<br/>Intelligent Agent (3)"]
         STB602["STB-602 (P2)<br/>Cyber Risk Mgmt (3)"]
         STC602["STC-602 (P3)<br/>FinTech / EdTech (3)"]
@@ -793,20 +868,22 @@ flowchart BT
         STC701["STC-701/702/703 (P3)<br/>XR / SaaS / Prod Mgmt (9)"]
     end
 
-    STI627 --> STI728
+    STI625 --> STI728
     MKU204 --> STI728
-    STI413 --> STI624
-    STI416 --> STI624
-    STI521 --> STI625
+    STI413 --> STI726
+    STI416 --> STI726
+    STI521 --> STI727
     STI307 --> STA602
     STI418 --> STB602
     STI416 --> STC602
     STI413 --> STA701
-    STI624 --> STA701
-    STI414 --> STA702
-    STI626 --> STA703
-    STI519 --> STB701
-    STB601 --> STB702
+    STI726 --> STA701
+    STI413 --> STA702
+    STI416 --> STA702
+    STI624 --> STA703
+    STI521 --> STA703
+    STI101 --> STB701
+    STI101 --> STB702
     STI306 --> STB703
     STI311 --> STC701
     STI416 --> STC702
@@ -827,7 +904,7 @@ flowchart BT
 
     class STI101,STI102,STI103,FST102,FST101,STI204,STI205,FST203,FST204,FST205,FST206,FST207,MKU204 fondasi;
     class STI306,STI307,STI308,STI309,STI310,STI311,STI312,STI413,STI414,STI415,STI416,STI417,STI418,FST408 inti;
-    class STI519,STI520,STI521,STI522,STI523,STA501,STB501,STC501,STI624,STI625,STI626,STI627,FST611,STA601,STB601,STB602,STC601,STC602,STI728,STA701,STB701,STC701,STC702,STC703 spesialisasi;
+    class STI519,STI520,STI521,STI522,STI523,STA501,STB501,STC501,STI624,STI625,STI726,STI727,FST611,STA601,STB601,STB602,STC601,STC602,STI728,STA701,STB701,STC701,STC702,STC703 spesialisasi;
     class FST610,FST612,FST613,FST714 puncak;
 ```
 
@@ -892,7 +969,7 @@ flowchart BT
     %% LEVEL MASTERY - SEMESTER 5 & 6 CORE
     subgraph MASTERY_CORE ["TAHAP MASTERY: CORE LANJUTAN (SEMESTER 5 & 6 — 33 SKS)"]
         S5_CORE["Semester 5 Core:<br/>• STI-519 Keamanan Info Lanjut (3)<br/>• STI-520 Data Mining & Vis (3)<br/>• STI-521 Internet of Things (3)<br/>• STI-522 Pemrograman Mobile (3)<br/>• STI-523 Manajemen Proyek TI (3)<br/>• MKU-507 KPM MBKM (3)"]
-        S6_CORE["Semester 6 Core:<br/>• STI-726 Deep Learning & NN (3)<br/>• STI-727 Digital Platform Eng. (3)<br/>• FST-611 Metodologi Penelitian (2)"]
+        S6_CORE["Semester 6 Core:<br/>• STI-624 Deep Learning & NN (3)<br/>• STI-625 Digital Platform Eng. (3)<br/>• FST-611 Metodologi Penelitian (2)"]
     end
 
     S5_CORE --> S6_CORE
@@ -939,11 +1016,11 @@ flowchart BT
 
 | Konsentrasi/Peminatan | Mata Kuliah | SKS | Semester |
 |---|---|---|---|
-| P1 Integrated Smart Systems | STA-501, 601, 602, 701, 702, 703 | 18 | 5,6,6,7,7,7 |
-| P2 Cloud Infra & Cybersecurity | STB-501, 601, 602, 701, 702, 703 | 18 | 5,6,6,7,7,7 |
-| P3 Digital Platform Eng | STC-501, 601, 602, 701, 702, 703 | 18 | 5,6,6,7,7,7 |
+| P1 Integrated Smart Systems | STA-501, 601, 602, 701, 702, 703 | 18 | 5,6,7,7,7,7 |
+| P2 Cloud Infra & Cybersecurity | STB-501, 601, 602, 701, 702, 703 | 18 | 5,6,7,7,7,7 |
+| P3 Digital Platform Eng | STC-501, 601, 602, 701, 702, 703 | 18 | 5,6,7,7,7,7 |
 
-Tempuh 1 paket penuh (1 di Sem 5, 2 di Sem 6, 3 di Sem 7). Ekspansi 502-503/603-604/704-705 disiapkan Dok. 025, 035-036.
+Tempuh 1 paket penuh (1 di Sem 5, 1 di Sem 6, 4 di Sem 7). Ekspansi 502-503/603-604/704-705 disiapkan Dok. 025, 035-036.
 
 # BAB IX — MODALITAS PEMBELAJARAN DAN RENCANA PEMBELAJARAN SEMESTER — sumber Dok. 007, Dok. 008, Dok. 018
 
@@ -967,7 +1044,28 @@ Luring (tatap muka), daring sinkron/asinkron, blended. Memperhatikan gaya belaja
 
 Sampul RPS wajib memuat: identitas MK (kode, BK, bobot T/P, semester, tanggal penyusunan); pengesahan (Dosen Pengembang RPS, Koordinator BK, Ka Prodi); CPL-Prodi yang dibebankan; CPMK (ABCD, Bloom); Sub-CPMK; korelasi CPMK↔Sub-CPMK; deskripsi singkat MK; bahan kajian/materi; pustaka utama & pendukung; dosen pengampu; MK prasyarat.
 
-Matriks mingguan 7 kolom RPS: (1) Pekan | (2) Sub-CPMK | (3) Topik Pembelajaran Terkait | (4) Kompetensi / Keterangan (ABCD) | (5) Metode | (6) Jumlah Jam (1 SKS = 50') | (7) Asesmen. Tugas 1 (Pekan 4) dan Tugas 2 (Pekan 12) terintegrasi dalam baris Sub-CPMK untuk mengevaluasi 2-3 pertemuan sebelumnya, bersifat fleksibel dan kondisional. UTS Pekan 8, UAS Pekan 16. Dok. 043 memuat RPS lengkap 46 MK (28 Core + 18 Peminatan) dengan format ini. Contoh RPS lengkap 1 MK penciri menjadi Lampiran 5.
+Matriks mingguan **8 kolom baku SN-Dikti** (Dok. 052 Bagian III): (1) Mg ke- | (2) Kemampuan akhir tiap tahapan belajar (Sub-CPMK) | (3) Penilaian: Indikator | (4) Penilaian: Kriteria & Teknik | (5) Bentuk, Metode Pembelajaran & Penugasan [Estimasi Waktu] — Luring (offline) | (6) Bentuk, Metode Pembelajaran & Penugasan [Estimasi Waktu] — Daring (online) | (7) Materi Pembelajaran [Pustaka] | (8) Bobot Penilaian (%). Tugas 1 (Pekan 4) dan Tugas 2 (Pekan 12) terintegrasi dalam baris Sub-CPMK untuk mengevaluasi 2-3 pertemuan sebelumnya, bersifat fleksibel dan kondisional. UTS Pekan 8, UAS Pekan 16; baris agregasi akhir wajib memuat `Total bobot penilaian: 100%`. Dok. 043 memuat RPS lengkap 46 MK (28 Core + 18 Peminatan) dengan format ini. Contoh RPS lengkap 1 MK penciri menjadi Lampiran 22.
+
+| Komponen RPS | Uraian |
+|---|---|
+| Nama Program Studi | Sistem dan Teknologi Informasi (S1) — FSTI Universitas Widyagama Malang |
+| Nama Mata Kuliah | Sesuai Dok. 005 §1 (contoh: Arsitektur dan Organisasi Sistem Teknologi Informasi) |
+| Kode Mata Kuliah | Sesuai Dok. 005 §1 (contoh: `STI-103`) |
+| Semester | Sesuai Dok. 005 §3 (contoh: Semester 1) |
+| Bobot SKS | Sesuai Dok. 005 §1 (contoh: 3 SKS / Teori) |
+| Dosen Pengampu | **[PERLU DATA UPPS]** — ditetapkan Ketua Program Studi |
+| CPL yang Dibebankan | Kode baku `CPL-01` s.d. `CPL-14` sesuai Dok. 004 §3 |
+| CPMK | 3–4 CPMK format ABCD, Taksonomi Bloom C2–C6 (Dok. 007 Tabel B) |
+| Sub-CPMK | Sub-CPMK mingguan untuk 16 pekan (Dok. 007 Tabel C) |
+| Bahan Kajian/Materi | Kode BoK APTIKOM IS2020 / IT2017 + pokok bahasan mingguan |
+| Metode Pembelajaran | Kuliah interaktif, diskusi kelas, Case Method, PjBL, praktikum laboratorium |
+| Bentuk Pembelajaran | Tatap muka luring + pembelajaran daring melalui LMS (Edlink/Moodle) |
+| Pengalaman Belajar Mahasiswa | Rumusan ABCD per pekan: *Audience—Behavior—Condition—Degree* |
+| Indikator Penilaian | Indikator unjuk kerja spesifik per Sub-CPMK |
+| Kriteria Penilaian | Rubrik analitik / holistik 4 skala (Dok. 008 §4, Dok. 018) |
+| Teknik dan Instrumen Penilaian | Tes tertulis, unjuk kerja, portofolio, presentasi; 4x titik asesmen baku |
+| Bobot Penilaian | Tugas 1 (20%) + UTS (25–30%) + Tugas 2 (20–25%) + UAS (30%) = 100% |
+| Referensi | Daftar pustaka MK — ditetapkan pengampu MK pada RPS yang disahkan |
 
 ## 9.6 Perangkat Pembelajaran
 
@@ -978,7 +1076,7 @@ RPS 67 MK, Rencana Tugas, Bahan Ajar, rubrik/portofolio (Dok. 008, 018). Analisi
 
 ## 10.1 Kebijakan MBKM Program Studi
 
-Semester 6 dan 7 fleksibel hingga 20 SKS sesuai Permendikbudristek 53/2023. Dikonversi ke paket MK peminatan, Capstone Project FSTI, dan PKL. Skema ekuivalensi Dok. 006: Magang MSIB Sem 6 mengonversi FST-610 Capstone (3) + FST-612 PKL (3) + FST-613 Pra-Skripsi (2) + Peminatan-2 (3) + STI-726 (3) + STI-727 (3) + FST-611 (2) = 19 SKS. Magang/Studi Independen/Wirausaha Sem 7 mengonversi STI-726 (3) + STI-727 (2) + STI-728 (3) + Peminatan 3-6 (12) = 20 SKS.
+Semester 6 dan 7 fleksibel hingga 20 SKS sesuai Permendikbudristek 53/2023. Dikonversi ke paket MK peminatan, Capstone Project FSTI, dan PKL. Skema ekuivalensi Dok. 006: Magang MSIB Sem 6 mengonversi FST-610 Capstone (3) + FST-612 PKL (3) + FST-613 Pra-Skripsi (2) + Peminatan-2 (3) + STI-624 (3) + STI-625 (3) + FST-611 (2) = 19 SKS. Magang/Studi Independen/Wirausaha Sem 7 mengonversi STI-726 (3) + STI-727 (2) + STI-728 (3) + Peminatan 3-6 (12) = 20 SKS.
 
 ## 10.2 Bentuk Kegiatan Pembelajaran MBKM (9 BKP wajib KPT)
 
@@ -998,11 +1096,19 @@ Semester 6 dan 7 fleksibel hingga 20 SKS sesuai Permendikbudristek 53/2023. Diko
 
 Semester 6 (Deep Learning, Platform Eng, Metopen, Capstone FSTI, PKL, Pra-Skripsi, Peminatan-2) dan Semester 7 (Integrasi AI, Smart City, Startup, Peminatan 3-6) dapat diganti paket MBKM setara atas persetujuan Ka Prodi dan pembimbing akademik.
 
+| Semester | Bentuk MBKM | Estimasi SKS | Keterangan |
+|:---:|---|:---:|---|
+| Semester 5 | Tidak dialokasikan | 0 | Semester 5 berisi MK wajib penuh (18 SKS + 1 MK peminatan 3 SKS = 21 SKS). Jendela MBKM baru dibuka mulai Semester 6 |
+| Semester 6 | Magang / Studi Independen / Wirausaha | s.d. 19 | Mengonversi `FST-610` Capstone (3) + `FST-612` PKL (3) + `FST-613` Pra-Skripsi (2) + Peminatan-2 (3) + `STI-624` (3) + `STI-625` (3) + `FST-611` (2) |
+| Semester 7 | Magang / Studi Independen / Wirausaha / Pertukaran | s.d. 20 | Mengonversi `STI-726` (3) + `STI-727` (2) + `STI-728` (3) + Peminatan 3–6 (12) |
+
+Batas atas 20 SKS per semester sesuai Permendikbudristek No. 53 Tahun 2023. Konversi hanya berlaku atas persetujuan Ketua Program Studi dan pembimbing akademik, dengan bukti kegiatan sesuai Tabel 10.4.
+
 ## 10.4 Mekanisme Rekognisi Kredit MBKM — sumber Dok. 006, Dok. 024
 
 | BKP MBKM | Bentuk Rekognisi | Mata Kuliah yang Direkognisi | SKS | Bukti Kegiatan |
 |---|---|---|---|---|
-| Magang MSIB/industri | Alih nilai langsung | FST-612 PKL; STI-726/626/627; peminatan | s.d. 20 | Logbook, laporan, nilai mitra, sertifikat |
+| Magang MSIB/industri | Alih nilai langsung | FST-612 PKL; STI-624/STI-625/STI-726/STI-727; peminatan | s.d. 20 | Logbook, laporan, nilai mitra, sertifikat |
 | Studi independen | Uji penyetaraan (E2) | STA/STB/STC-601–703 | 3 per MK | Produk, portofolio, sidang |
 | Wirausaha merdeka | Uji penyetaraan | STI-728, FST-610 | 2–3 | MVP, validasi pasar, traksi |
 | Capstone lintas prodi | Alih nilai | FST-610 Capstone FSTI | 3 | Produk TRL≥5, expo/demo day |
@@ -1044,10 +1150,11 @@ Skema baku 4 titik = 100% (1-to-1 ke 4 CPMK): Tugas 1 Pekan 4/5 CPMK-1 20% (teor
 
 | CPL | Mata Kuliah Pendukung | Instrumen Penilaian | Target Capaian | Waktu Evaluasi |
 |---|---|---|---|---|
-| S1 | MKWU, KPM, Capstone, PKL, FST-206 | Observasi, penilaian diri/antar-mhs, portofolio | ≥65 individu; ≥80% kohor | Tiap semester |
-| KU1–KU3 | Capstone, PKL, seminar, proyek | Presentasi, karya tulis, unjuk kerja | ≥65; ≥80% kohor | Tugas/UTS/UAS |
-| P1–P4 | Core STI, FSTI | Tes tulis/lisan | ≥65; ≥80% kohor | UTS/UAS |
-| KK1–KK6 | Peminatan, proyek, MBKM | Unjuk kerja, produk, portofolio | ≥65; ≥80% kohor | Tugas 1-2, UAS |
+| CPL-01 | MKWU, KPM, Capstone, PKL, FST-206 | Observasi, penilaian diri/antar-mhs, portofolio | ≥65 individu; ≥80% kohor | Tiap semester |
+| CPL-02–CPL-04 | Capstone, PKL, seminar, proyek | Presentasi, karya tulis, unjuk kerja | ≥65; ≥80% kohor | Tugas/UTS/UAS |
+| CPL-05–CPL-08 | Core STI, FSTI | Tes tulis/lisan | ≥65; ≥80% kohor | UTS/UAS |
+| CPL-09–CPL-10 | `STI-307`, `STI-413`, `STI-414`, `STI-415`, `STI-520`, `STI-624`, `STI-726`, peminatan P1 | Unjuk kerja model ML/DL, pipeline data, portofolio | ≥65; ≥80% kohor | Tugas 1-2, UAS |
+| CPL-11–CPL-14 | `STI-310`, `STI-312`, `STI-417`, `STI-418`, `STI-519`, `STI-521`, `STI-522`, `STI-625`, `STI-727`, `STI-728`, peminatan P2/P3 | Unjuk kerja sistem, produk, portofolio | ≥65; ≥80% kohor | Tugas 1-2, UAS |
 
 Formula: Score_CPMK(j,k,i) = Σ(W(jm)×Score(m,i)); NA(k,i) = Σ(W(CPMKj,k)×Score(CPMKj,k,i)); Attainment_CPL(x,i) = Σ(SKS(k)×Weight(k,CPLx)×NA(k,i)) / Σ(SKS(k)×Weight(k,CPLx)); ambang lulus CPL 65,0 (B/Memuaskan); kohor = % mahasiswa ≥65 per angkatan, target ≥80% (LAM INFOKOM Kriteria 9). Integrasi ke SKPI Dok. 008 §5.
 
@@ -1117,24 +1224,68 @@ Tahapan kurikulum sebagai titik masuk: Fondasi 1-2 (maba), Inti 3-4 (transfer/RP
 Kurikulum SISTEKIN 2026 menetapkan arah AI/Smart Systems + Technopreneurship dengan 14 CPL, 146 SKS/55 MK, 3 peminatan seimbang, dan asesmen OBE 4 titik. Naskah ini menjadi pedoman penyelenggaraan pendidikan; hal administratif (SK, akreditasi, PMB) mengikuti dokumen resmi UPPS. Evaluasi berkala PPEPP menjamin relevansi dan peningkatan berkelanjutan. Rincian operasional: Dok. 001–044 dan lampiran berikut.
 
 ---
-# LAMPIRAN — sumber dokumen asli terintegrasi penuh
+# LAMPIRAN — 38 Butir Sesuai Urutan Template KPT 2024
 
-| Lampiran | Isi | Sumber verbatim | Status |
-|---|---|---|---|
-| 1 | Master Matriks Keterlacakan OBE I-R-M 14 CPL x 55 MK | Dok. 004 §3–§6 + Dok. 011 Sheet 5–7 | ✅ terintegrasi — rekap BAB VIII §8.4–§8.5; matriks penuh 55 baris menjadi bagian tak terpisahkan (rujuk Dok. 004) |
-| 2 | Portofolio Silabus 3-Tabel 67 MK (Identitas, CPMK ABCD-Bloom C2–C6, Matriks 16 Pekan, 4x Asesmen) | Dok. 007 (2824 baris) | ✅ terintegrasi penuh — 1 contoh MK model di bawah verbatim; 66 MK sisanya berlaku penuh dari Dok. 007 tanpa perubahan |
-| 3 | Instrumen Tracer Study Alumni & Survei Pengguna Lulusan + PEO Measurement Plan | Dok. 010 §5–§6, §3 | ✅ terintegrasi |
-| 4 | Rubrik Master Asesmen OBE 4 klaster | Dok. 008 §4 + Dok. 018 §3 | ✅ 3 rubrik verbatim BAB XI §11.3; holistik & skala persepsi dilengkapi bertahap |
-| 5 | Contoh RPS Lengkap 7 kolom (model 1 MK penciri) | STI-103 di bawah (verbatim Dok. 043) | ✅ model penuh di bawah |
-| 6 | Diagram Analisis Pembelajaran + garis entry behavior | Menyusul per MK penciri (KPT Pasal 12 ayat 3c) | ❌ belum ada di sumber — ditulis bertahap |
-| 7 | Panduan Capstone Project FST-610 & 4 Opsi TA Non-Skripsi FST-714 | Dok. 009 §1–§2 verbatim BAB X §10.6 | ✅ terintegrasi |
-| 8 | Panduan & Simulasi Akselerasi 7 Semester / 3,5 Tahun | Dok. 015 (146 SKS ditempuh) | ✅ terintegrasi — BAB VIII §8.1 |
-| 9 | Pohon Prasyarat dan Audit Jalur Pondasi | Dok. 012 + Dok. 017 Zero Redundancy/Gap | ✅ terintegrasi — BAB VIII §8.5 |
-| 10 | Boundary Guardrails In-Scope/Out-of-Scope/Handoff + 5 Golden Rules | Dok. 037 + Dok. 042–044 | ✅ terintegrasi |
+> Penomoran dan urutan mengikuti `Template_KPT_2024.docx` (blok 487–524, butir 1 s.d. 38). Pemetaan induk: **Dok. 038**. Konten tersusun: **Dok. 039** (14 butir SIAP), **Dok. 040** (4 butir RAKIT), **Dok. 041** (4 butir PENULISAN BARU). Legenda status: 🟢 **SIAP** = konten tersedia penuh, cukup disalin; 🟡 **RAKIT** = bahan tersedia, perlu dirangkai menjadi dokumen lampiran; 🟠 **BARU** = draf tersedia, perlu finalisasi; 🔴 **UPPS** = dokumen/data institusi yang tidak dapat diturunkan dari naskah rancangan kurikulum.
 
-## Lampiran 5 — Model Penuh 1 MK (verbatim Dok. 007 §5: STI-103 Arsitektur dan Organisasi Sistem TI, 3 SKS, Sem 1)
+| No | Butir Lampiran (Template KPT 2024) | Sumber Konten SISTEKIN | Status |
+|:--:|---|---|:--:|
+| 1 | SK Tim Penyusun Kurikulum | Dokumen resmi UPPS (SK Rektor/Fakultas) | 🔴 UPPS |
+| 2 | SK Penetapan Kurikulum | SK Penetapan Kurikulum 2026 oleh Rektor | 🔴 UPPS |
+| 3 | Berita Acara Penyusunan Kurikulum | Sekretariat Kurikulum FSTI | 🔴 UPPS |
+| 4 | Notulensi Rapat Kurikulum | `ARSIP/KURIKULUM2025/Notulensi Rapat VMTS & Kurikulum Program Studi SIST 090626.pdf` (tersedia); notulensi rapat revisi 2026 belum terkumpul | 🔴 UPPS |
+| 5 | Daftar Hadir Rapat Kurikulum | Arsip sekretariat kurikulum | 🔴 UPPS |
+| 6 | Dokumentasi FGD Stakeholder | Arsip fakultas | 🔴 UPPS |
+| 7 | Daftar Hadir FGD Stakeholder | Arsip fakultas | 🔴 UPPS |
+| 8 | Hasil Tracer Study | Instrumen: Dok. 010 §5–§6 + Bab II §2.6; data riil responden dari PMB/UPPS | 🟡 RAKIT |
+| 9 | Hasil Analisis Kebutuhan Stakeholder | Dok. 001 + Dok. 010 §3 + Bab II §2.4–§2.5 | 🟡 RAKIT |
+| 10 | Hasil Benchmarking Kurikulum | Dok. 039 Lampiran 10 (Dok. 001) + Bab II §2.7 | 🟢 SIAP |
+| 11 | Profil Lulusan dan Deskripsinya | Dok. 039 Lampiran 11 (Dok. 002) + Bab V §5.2 | 🟢 SIAP |
+| 12 | Rumusan CPL | Dok. 039 Lampiran 12 (Dok. 003, 009A–009E) + Bab V §5.3 | 🟢 SIAP |
+| 13 | Matriks Profil Lulusan dengan CPL | Dok. 039 Lampiran 13 (Dok. 004 §1) + Bab V §5.4 | 🟢 SIAP |
+| 14 | Matriks CPL dengan KKNI/SN-Dikti | Dok. 039 Lampiran 14 (Dok. 003 §2) + Bab V §5.5 | 🟢 SIAP |
+| 15 | Matriks CPL dengan Bahan Kajian | Dok. 039 Lampiran 15 (Dok. 003, 016) + Bab VI §6.3 | 🟢 SIAP |
+| 16 | Matriks Bahan Kajian dengan Mata Kuliah | Dok. 039 Lampiran 16 (Dok. 003) + Bab VI §6.4 | 🟢 SIAP |
+| 17 | Matriks CPL dengan Mata Kuliah | Dok. 039 Lampiran 17 (Dok. 004 §3–§6) + Dok. 011 Sheet 5–7 + Bab VIII §8.4 | 🟢 SIAP |
+| 18 | Daftar Mata Kuliah | Dok. 039 Lampiran 18 (Dok. 005) + Bab VII §7.4 | 🟢 SIAP |
+| 19 | Struktur Kurikulum per Semester | Dok. 039 Lampiran 19 (Dok. 005) + Bab VIII §8.2–§8.3 | 🟢 SIAP |
+| 20 | Peta Kurikulum | Dok. 041 Lampiran 20 (Dok. 005, 012) + Bab VIII §8.5 | 🟠 BARU |
+| 21 | Daftar Mata Kuliah Pilihan/Konsentrasi | Dok. 039 Lampiran 21 (Dok. 006, 025) + Bab VIII §8.6 | 🟢 SIAP |
+| 22 | RPS seluruh mata kuliah | `PERANGKAT_AJAR/055`–`100` (46 MK × 5 dokumen) + `PERANGKAT_AJAR/113` (FST-714) + Dok. 043 + Dok. 053; model di bawah | 🟡 RAKIT |
+| 23 | Rencana Tugas Mahasiswa (RTM) | Dok. 041 Lampiran 23 (Dok. 007, 018) | 🟠 BARU |
+| 24 | Rubrik Penilaian | Dok. 039 Lampiran 24 (Dok. 008 §4, 018, 033) + Bab XI §11.3 | 🟢 SIAP |
+| 25 | Instrumen Penilaian CPL | Dok. 040 Lampiran 25 (Dok. 008) + Bab XI §11.4 | 🟡 RAKIT |
+| 26 | Pedoman MBKM Program Studi | Dok. 039 Lampiran 26 (Dok. 034, 006) + Bab X §10.1–§10.2 | 🟢 SIAP |
+| 27 | SOP Pelaksanaan MBKM | Dok. 041 Lampiran 27 (Dok. 006, 034) + Bab X §10.5 | 🟠 BARU |
+| 28 | Format Rekognisi/Konversi MBKM | Dok. 039 Lampiran 28 (Dok. 024, 034) + Bab X §10.3–§10.4 | 🟢 SIAP |
+| 29 | Daftar Mitra MBKM | Data MoU Bagian Kerjasama/UPPS | 🔴 UPPS |
+| 30 | SOP Penyusunan & Peninjauan RPS | Dok. 041 Lampiran 30 (Dok. 032, 052, 053) + Bab IX §9.5–§9.6 | 🟠 BARU |
+| 31 | SOP Evaluasi Kurikulum | Dok. 040 Lampiran 31 (Dok. 010 §9, 017) + Bab XII §12.4–§12.5 | 🟡 RAKIT |
+| 32 | SOP Penilaian Pembelajaran | Dok. 040 Lampiran 32 (Dok. 008, 018) + Bab XI §11.1–§11.6 | 🟡 RAKIT |
+| 33 | SOP Tugas Akhir/Skripsi | Dok. 040 Lampiran 33 (Dok. 009) + Bab X §10.6 | 🟡 RAKIT |
+| 34 | Roadmap Penelitian Program Studi | Dokumen LPPM/UPPS | 🔴 UPPS |
+| 35 | Roadmap Pengabdian kepada Masyarakat Program Studi | Dokumen LPPM/UPPS | 🔴 UPPS |
+| 36 | Pemetaan Dosen Berdasarkan Bidang Keahlian | Data kepegawaian; rencana kebutuhan: `KEBUTUHAN_DOSEN_DAN_PETA_RUMPUN_ILMU_SISTEKIN_2026_2027_10112026.md` | 🔴 UPPS |
+| 37 | Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran | Inventaris bagian sarana-prasarana | 🔴 UPPS |
+| 38 | Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum | Dokumen SPMI UWG (LPM) | 🔴 UPPS |
 
-### Tabel 5.A — Identitas & Pemetaan Makro Mata Kuliah
+### Rekapitulasi Status 38 Lampiran
+
+| Status | Jumlah | Nomor Butir |
+|:--:|:--:|---|
+| 🟢 SIAP | 14 | 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 24, 26, 28 |
+| 🟡 RAKIT | 7 | 8, 9, 22, 25, 31, 32, 33 |
+| 🟠 BARU | 4 | 20, 23, 27, 30 |
+| 🔴 UPPS | 13 | 1, 2, 3, 4, 5, 6, 7, 29, 34, 35, 36, 37, 38 |
+| **Total** | **38** | — |
+
+> **Cakupan Lampiran 22 (RPS seluruh MK).** Portofolio 67 MK: **47 MK** memiliki paket perangkat ajar 5 dokumen (RPS, SAP, Outline Modul, Rencana Evaluasi Asesmen, Rubrik Penilaian) di `KURIKULUM2026_REVISI/PERANGKAT_AJAR/` — 28 MK Core STI + 18 MK Peminatan (`055`–`100`) serta `FST-714` Skripsi (`113`). **20 MK** belum memiliki RPS: 8 MKWU (`MKU-101` s.d. `MKU-508`) dan 12 MK wajib fakultas (`FST-101` s.d. `FST-613`, di luar `FST-714`); penomoran cadangannya mulai `101` ke atas sesuai `PERANGKAT_AJAR/README.md` §2. Mutu substantif paket `086`–`100` dan beberapa paket semester sebelumnya masih memerlukan audit dan pengesahan pengampu.
+
+> **Butir yang tidak dapat ditutup dari naskah kurikulum.** 13 butir berstatus 🔴 UPPS (SK, berita acara, daftar hadir, dokumentasi FGD, mitra MBKM, roadmap penelitian/PkM, data dosen, inventaris lab, dokumen SPMI) memerlukan dokumen resmi tingkat universitas/fakultas. Butir 4 sebagian tersedia: notulensi rapat VMTS & kurikulum 2025 ada di `ARSIP/KURIKULUM2025/`, sedangkan notulensi rapat revisi 2026 belum terkumpul.
+
+## Lampiran 22 — RPS Seluruh Mata Kuliah: Model Penuh 1 MK Penciri (STI-103 Arsitektur dan Organisasi Sistem TI, 3 SKS, Semester 1)
+
+### Tabel L22.A — Identitas & Pemetaan Makro Mata Kuliah
 
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
@@ -1142,91 +1293,48 @@ Kurikulum SISTEKIN 2026 menetapkan arah AI/Smart Systems + Technopreneurship den
 | Bobot SKS / Tipe | 3 SKS / Teori (150m Kuliah + 180m Mandiri) |
 | Semester / Rumpun MK | Semester 1 / Infrastruktur, Sistem & Cloud (Core STI) |
 | Prasyarat Akademik | Tidak ada (fondasi sistem tingkat pertama) |
-| CPL yang Dibebankan | P1 (representasi data & logika), P3 (arsitektur hardware, virtualisasi & infra), KU1 (pemikiran logis) |
+| CPL yang Dibebankan | CPL-05 (representasi data & logika), CPL-07 (arsitektur hardware, virtualisasi & infra), CPL-02 (pemikiran logis) |
 | Profil Lulusan (PL) | PL-1 (Intelligent IS & AI Engineer), PL-2 (Cloud Infrastructure & Cybersecurity Integrator) |
 | Target PEO | PEO-1 (Professional Practice & Systems Integration), PEO-3 (Research & Lifelong Learning) |
 
-### Tabel 5.B — Formulasi CPMK (Format ABCD & Level Bloom)
+### Tabel L22.B — Formulasi CPMK (Format ABCD & Level Bloom)
 
 | Kode CPMK | Rumusan CPMK | Bloom | CPL |
 |---|---|:---:|:---:|
-| CPMK-1 | Mahasiswa mampu menerapkan representasi data biner, heksadesimal, floating point IEEE 754, dan siklus eksekusi instruksi Von Neumann pada arsitektur prosesor secara tepat dan akurat. | C3 | P1, P3 |
-| CPMK-2 | Mahasiswa mampu menganalisis rancangan rangkaian logika kombinasional dan sekuensial menggunakan gerbang logika biner dan flip-flop sebagai dasar operasi ALU. | C4 | P1, KU1 |
-| CPMK-3 | Mahasiswa mampu membandingkan karakteristik arsitektur prosesor CISC (x86_64) vs RISC (ARM64/RISC-V), hirarki memori cache L1/L2/L3, dan akselerator GPU/NPU dalam skenario beban kerja nyata secara kritis. | C4 | P3, KU1 |
-| CPMK-4 | Mahasiswa mampu mengevaluasi mekanisme bus sistem, interupsi I/O, abstraksi virtualisasi hardware (hypervisor), dan organisasi server data center untuk infrastruktur cloud modern secara komprehensif. | C5 | P3, KU1 |
+| CPMK-1 | Mahasiswa mampu menerapkan representasi data biner, heksadesimal, floating point IEEE 754, dan siklus eksekusi instruksi Von Neumann pada arsitektur prosesor secara tepat dan akurat. | C3 | CPL-05, CPL-07 |
+| CPMK-2 | Mahasiswa mampu menganalisis rancangan rangkaian logika kombinasional dan sekuensial menggunakan gerbang logika biner dan flip-flop sebagai dasar operasi ALU. | C4 | CPL-05, CPL-02 |
+| CPMK-3 | Mahasiswa mampu membandingkan karakteristik arsitektur prosesor CISC (x86_64) vs RISC (ARM64/RISC-V), hirarki memori cache L1/L2/L3, dan akselerator GPU/NPU dalam skenario beban kerja nyata secara kritis. | C4 | CPL-07, CPL-02 |
+| CPMK-4 | Mahasiswa mampu mengevaluasi mekanisme bus sistem, interupsi I/O, abstraksi virtualisasi hardware (hypervisor), dan organisasi server data center untuk infrastruktur cloud modern secara komprehensif. | C5 | CPL-07, CPL-02 |
 
-### Tabel 5.C — Matriks Rencana Pembelajaran 16 Pekan (Format 7 Kolom)
+### Tabel L22.C — Matriks Rencana Pembelajaran 16 Pekan (Format 8 Kolom Baku SN-Dikti — Dok. 052 Bagian III)
 
-| Pekan | Sub-CPMK | Topik Pembelajaran Terkait | Kompetensi / Keterangan (ABCD) | Metode | Jumlah Jam | Asesmen |
-|:---:|:---:|---|---|---|:---:|:---:|
-| 1 | — | Pengantar MK, Kontrak Belajar & Orientasi | Mahasiswa (*A*) memahami ruang lingkup MK, capaian pembelajaran, dan skema asesmen (*B*) melalui penjelasan dosen (*C*) secara jelas (*D*). | Kuliah Interaktif | 150' | — |
-| 2 | Sub-1.1 | Mengonversi representasi bilangan biner | Mahasiswa (*A*) mampu mengonversi representasi bilangan biner, heksadesimal, dan floating point IEEE 754 (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-1. | Kuliah / Diskusi | 150' | — |
-| 3 | Sub-1.2 | Menjelaskan siklus eksekusi instruksi Fetch-Decode-Execute | Mahasiswa (*A*) mampu menjelaskan siklus eksekusi instruksi Fetch-Decode-Execute pada arsitektur Von Neumann (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-1. | Kuliah / Diskusi | 150' | — |
-| 4 | Sub-2.1 | Menganalisis gerbang logika biner dan rangkaian kombinasional sebagai dasar ALU | Mahasiswa (*A*) mampu menganalisis gerbang logika biner dan rangkaian kombinasional sebagai dasar ALU (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-2. | Kuliah / Diskusi | 150' | **Tugas 1** (20%) — evaluasi Sub-CPMK Pekan 2–3 |
-| 5 | Sub-2.2 | Menganalisis flip-flop dan rangkaian logika sekuensial dasar | Mahasiswa (*A*) mampu menganalisis flip-flop dan rangkaian logika sekuensial dasar (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-2. | Kuliah / Diskusi | 150' | — |
-| 6 | Sub-3.1 | Membandingkan karakteristik arsitektur prosesor CISC (x86_64) dan RISC (ARM64/RISC-V) | Mahasiswa (*A*) mampu membandingkan karakteristik arsitektur prosesor CISC (x86_64) dan RISC (ARM64/RISC-V) (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-3. | Kuliah / Diskusi | 150' | — |
-| 7 | Sub-3.2 | Menganalisis hierarki memori dan cache (L1/L2/L3) serta akselerator GPU/NPU | Mahasiswa (*A*) mampu menganalisis hierarki memori dan cache (L1/L2/L3) serta akselerator GPU/NPU (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-3. | Kuliah / Diskusi | 150' | — |
-| 8 | CPMK-1 s.d. 3 | **Ujian Tengah Semester (UTS)** | Mahasiswa (*A*) mendemonstrasikan penguasaan CPMK-1 s.d. CPMK-3 (*B*) melalui ujian tertulis/praktikum (*C*) dengan kriteria ketuntasan minimal (*D*). | Ujian | 150' | **UTS** (30%) |
-| 9 | Sub-4.1 | Mengevaluasi mekanisme bus sistem dan interupsi I/O | Mahasiswa (*A*) mampu mengevaluasi mekanisme bus sistem dan interupsi I/O (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-4. | Kuliah / Diskusi | 150' | — |
-| 10 | Sub-4.2 | Mengevaluasi abstraksi virtualisasi hardware (Hypervisor) dan organisasi server data center | Mahasiswa (*A*) mampu mengevaluasi abstraksi virtualisasi hardware (Hypervisor) dan organisasi server data center untuk cloud (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-4. | Kuliah / Diskusi | 150' | — |
-| 11 | CPMK-3, CPMK-4 | Studi Kasus / Proyek Terapan | Mahasiswa (*A*) menerapkan CPMK-3 dan CPMK-4 (*B*) pada studi kasus/proyek nyata (*C*) secara kolaboratif dan terukur (*D*). | PjBL / Case Method | 150' | — |
-| 12 | CPMK-4 | Proyek Terapan Lanjut & Presentasi Antara | Mahasiswa (*A*) menyajikan progres proyek/tugas akhir (*B*) dalam forum kelas (*C*) dengan argumen yang valid (*D*). | PjBL / Presentasi | 150' | **Tugas 2** (20%) — evaluasi Sub-CPMK Pekan 9–11 |
-| 13 | Seluruh CPMK | Penyempurnaan Proyek / Tugas Akhir | Mahasiswa (*A*) menyempurnakan hasil proyek/tugas akhir (*B*) berdasarkan umpan balik (*C*) secara mandiri dan berkualitas (*D*). | PjBL / Konsultasi | 150' | — |
-| 14 | Seluruh CPMK | Review & Konsultasi UAS | Mahasiswa (*A*) mengonsolidasikan seluruh capaian pembelajaran (*B*) melalui review dan konsultasi (*C*) secara komprehensif (*D*). | Diskusi / Konsultasi | 150' | — |
-| 15 | Seluruh CPMK | Presentasi Final / Demonstrasi | Mahasiswa (*A*) mempresentasikan hasil akhir proyek/tugas (*B*) di hadapan dosen dan rekan (*C*) secara profesional (*D*). | Presentasi | 150' | — |
-| 16 | Seluruh CPMK | **UAS / Tugas Akhir / Proyek** | Mahasiswa (*A*) mendemonstrasikan penguasaan seluruh CPMK (*B*) melalui ujian/proyek akhir (*C*) dengan kriteria ketuntasan minimal (*D*). | Ujian / Proyek Akhir | 150' | **UAS** (30%) |
+| Mg ke- | Kemampuan akhir tiap tahapan belajar (Sub-CPMK) | Penilaian: Indikator | Penilaian: Kriteria & Teknik | Bentuk, Metode Pembelajaran & Penugasan Mahasiswa [Estimasi Waktu] — Luring (offline) | Bentuk, Metode Pembelajaran & Penugasan Mahasiswa [Estimasi Waktu] — Daring (online) | Materi Pembelajaran [Pustaka] | Bobot Penilaian (%) |
+|:---:|---|:---:|---|---|---|---|:---:|
+| 1 | — | 1.1 Ketepatan memahami ruang lingkup MK, CPL, CPMK, dan skema 4x asesmen | Kriteria: rubrik holistik (kehadiran & partisipasi aktif). Teknik: observasi | Kuliah Interaktif & Diskusi Kelas — TM: 150 menit | LMS: unduh RPS & kontrak belajar, forum perkenalan — PT: 180 menit; BM: 180 menit | Pengantar MK, kontrak belajar, orientasi ruang lingkup Arsitektur & Organisasi STI [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 2 | Sub-1.1 — Mahasiswa (*A*) mampu mengonversi representasi bilangan biner, heksadesimal, dan floating point IEEE 754 (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-1. | 1.2 Ketepatan konversi antarbasis bilangan dan representasi floating point | Kriteria: rubrik analitik (ketepatan & kelengkapan langkah). Teknik: kuis tertulis & latihan terstruktur | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: bahan ajar digital + kuis formatif konversi bilangan — PT: 180 menit; BM: 180 menit | Representasi bilangan biner, heksadesimal, floating point IEEE 754 [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 3 | Sub-1.2 — Mahasiswa (*A*) mampu menjelaskan siklus eksekusi instruksi Fetch-Decode-Execute pada arsitektur Von Neumann (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-1. | 1.3 Ketepatan menjelaskan urutan tahap Fetch-Decode-Execute dan peran register | Kriteria: rubrik analitik (ketepatan urutan & istilah). Teknik: tes tertulis singkat | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: video animasi siklus instruksi + forum diskusi — PT: 180 menit; BM: 180 menit | Siklus eksekusi instruksi Fetch-Decode-Execute, register, ALU, unit kontrol [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 4 | Sub-2.1 — Mahasiswa (*A*) mampu menganalisis gerbang logika biner dan rangkaian kombinasional sebagai dasar ALU (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-2. | 2.1 Ketepatan menurunkan fungsi boolean dan menyusun rangkaian kombinasional | Kriteria: rubrik analitik 4 skala (ketepatan, kelengkapan, orisinalitas, ketepatan waktu). Teknik: penugasan terstruktur (Tugas 1) | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: pengumpulan Tugas 1 + umpan balik — PT: 180 menit; BM: 180 menit | Gerbang logika biner, aljabar boolean, rangkaian kombinasional, dasar ALU [Pustaka: PERLU DATA DOSEN PENGAMPU] | **20** |
+| 5 | Sub-2.2 — Mahasiswa (*A*) mampu menganalisis flip-flop dan rangkaian logika sekuensial dasar (*B*) melalui pembelajaran terstruktur (*C*) secara tepat dan terukur (*D*). Selaras CPMK-2. | 2.2 Ketepatan membedakan perilaku rangkaian sekuensial terhadap clock | Kriteria: rubrik analitik. Teknik: tes tertulis & latihan terstruktur | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: simulasi rangkaian sekuensial + kuis — PT: 180 menit; BM: 180 menit | Flip-flop, register, counter, rangkaian logika sekuensial dasar [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 6 | Sub-3.1 — Mahasiswa (*A*) mampu membandingkan karakteristik arsitektur prosesor CISC (x86_64) dan RISC (ARM64/RISC-V) (*B*) melalui pembelajaran terstruktur (*C*) secara kritis (*D*). Selaras CPMK-3. | 3.1 Ketepatan membandingkan set instruksi, jumlah register, dan kompleksitas pipeline | Kriteria: rubrik analitik (kedalaman argumen & ketepatan data). Teknik: studi kasus tertulis | Kuliah & Diskusi Kelas (Case Method) — TM: 150 menit | LMS: studi kasus komparasi arsitektur + forum — PT: 180 menit; BM: 180 menit | Arsitektur CISC (x86_64) vs RISC (ARM64/RISC-V), set instruksi, pipeline [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 7 | Sub-3.2 — Mahasiswa (*A*) mampu menganalisis hierarki memori dan cache (L1/L2/L3) serta akselerator GPU/NPU (*B*) melalui pembelajaran terstruktur (*C*) secara kritis (*D*). Selaras CPMK-3. | 3.2 Ketepatan menganalisis trade-off latensi, kapasitas, dan biaya antarlevel memori | Kriteria: rubrik analitik. Teknik: tes tertulis & latihan terstruktur | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: bahan ajar hierarki memori + latihan — PT: 180 menit; BM: 180 menit | Hierarki memori, cache L1/L2/L3, akselerator GPU/NPU [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 8 | CPMK-1 s.d. CPMK-3 — Mahasiswa (*A*) mendemonstrasikan penguasaan CPMK-1 s.d. CPMK-3 (*B*) melalui ujian tertulis (*C*) dengan kriteria ketuntasan minimal (*D*). | 8.1 Ketepatan jawaban atas naskah soal UTS yang mencakup Sub-CPMK Pekan 2–7 | Kriteria: rubrik analitik per butir soal, ambang ketuntasan minimal. Teknik: tes tertulis (UTS) | Ujian Tengah Semester (luring) — TM: 150 menit | LMS: distribusi naskah, unggah jawaban, rekap nilai — PT: 60 menit; BM: 120 menit | Evaluasi Tengah Semester — cakupan materi Pekan 1 s.d. 7 [Naskah soal: Lampiran RPS] | **30** |
+| 9 | Sub-4.1 — Mahasiswa (*A*) mampu mengevaluasi mekanisme bus sistem dan interupsi I/O (*B*) melalui pembelajaran terstruktur (*C*) secara komprehensif (*D*). Selaras CPMK-4. | 4.1 Ketepatan mengevaluasi jalur bus dan prioritas penanganan interupsi | Kriteria: rubrik analitik. Teknik: tes tertulis & latihan terstruktur | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: bahan ajar bus sistem + kuis — PT: 180 menit; BM: 180 menit | Bus sistem, arbitrasi, interupsi I/O, DMA [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 10 | Sub-4.2 — Mahasiswa (*A*) mampu mengevaluasi abstraksi virtualisasi hardware (hypervisor) dan organisasi server data center untuk cloud (*B*) melalui pembelajaran terstruktur (*C*) secara komprehensif (*D*). Selaras CPMK-4. | 4.2 Ketepatan mengevaluasi jenis hypervisor dan implikasi organisasi rak data center | Kriteria: rubrik analitik. Teknik: tes tertulis & latihan terstruktur | Kuliah & Diskusi Kelas — TM: 150 menit | LMS: bahan ajar virtualisasi + forum — PT: 180 menit; BM: 180 menit | Virtualisasi hardware, hypervisor Tipe 1/2, organisasi server data center [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 11 | CPMK-3 & CPMK-4 — Mahasiswa (*A*) mampu menerapkan CPMK-3 dan CPMK-4 (*B*) pada studi kasus/proyek nyata (*C*) secara kolaboratif dan terukur (*D*). | 11.1 Ketepatan merancang arsitektur solusi pada studi kasus yang diberikan | Kriteria: rubrik analitik (ketepatan teknis, kelengkapan, kerja tim). Teknik: unjuk kerja proyek | PjBL / Case Method (luring) — TM: 150 menit | LMS: repositori proyek, log kerja tim, forum — PT: 180 menit; BM: 180 menit | Studi kasus terapan arsitektur & organisasi sistem TI [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 12 | CPMK-4 — Mahasiswa (*A*) mampu menyajikan progres proyek/tugas akhir (*B*) dalam forum kelas (*C*) dengan argumen yang valid (*D*). | 12.1 Ketepatan substansi, validitas argumen, dan kualitas presentasi | Kriteria: rubrik analitik 4 skala. Teknik: presentasi & unjuk kerja (Tugas 2) | PjBL / Presentasi Antara (luring) — TM: 150 menit | LMS: unggah laporan progres & slide — PT: 180 menit; BM: 180 menit | Proyek terapan lanjut & presentasi antara [Pustaka: PERLU DATA DOSEN PENGAMPU] | **20** |
+| 13 | Seluruh CPMK — Mahasiswa (*A*) mampu menyempurnakan hasil proyek/tugas akhir (*B*) berdasarkan umpan balik (*C*) secara mandiri dan berkualitas (*D*). | 13.1 Ketepatan menindaklanjuti umpan balik dosen dan rekan | Kriteria: rubrik analitik (perbaikan terukur). Teknik: penilaian portofolio | PjBL / Konsultasi (luring) — TM: 150 menit | LMS: revisi dokumen proyek, catatan konsultasi — PT: 180 menit; BM: 180 menit | Penyempurnaan proyek/tugas akhir berbasis umpan balik [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 14 | Seluruh CPMK — Mahasiswa (*A*) mampu mengonsolidasikan seluruh capaian pembelajaran (*B*) melalui review dan konsultasi (*C*) secara komprehensif (*D*). | 14.1 Ketepatan memetakan cakupan UAS terhadap seluruh CPMK | Kriteria: rubrik holistik. Teknik: observasi & tanya jawab | Diskusi / Konsultasi (luring) — TM: 150 menit | LMS: ringkasan materi UAS, bank soal latihan — PT: 180 menit; BM: 180 menit | Review & konsultasi persiapan UAS [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 15 | Seluruh CPMK — Mahasiswa (*A*) mampu mempresentasikan hasil akhir proyek/tugas (*B*) di hadapan dosen dan rekan (*C*) secara profesional (*D*). | 15.1 Kualitas produk akhir, kedalaman jawaban, dan profesionalitas presentasi | Kriteria: rubrik analitik. Teknik: presentasi & demonstrasi | Presentasi Final / Demonstrasi (luring) — TM: 150 menit | LMS: unggah laporan akhir & artefak proyek — PT: 180 menit; BM: 180 menit | Presentasi final & demonstrasi produk proyek [Pustaka: PERLU DATA DOSEN PENGAMPU] | — |
+| 16 | Seluruh CPMK — Mahasiswa (*A*) mendemonstrasikan penguasaan seluruh CPMK (*B*) melalui ujian/proyek akhir (*C*) dengan kriteria ketuntasan minimal (*D*). | 16.1 Ketepatan jawaban naskah UAS dan/atau kualitas proyek akhir | Kriteria: rubrik analitik per butir soal, ambang ketuntasan minimal. Teknik: tes tertulis & unjuk kerja (UAS) | Ujian Akhir Semester / Proyek Akhir (luring) — TM: 150 menit | LMS: distribusi naskah, unggah jawaban, rekap nilai — PT: 60 menit; BM: 120 menit | Evaluasi Akhir Semester — cakupan seluruh CPMK [Naskah soal: Lampiran RPS] | **30** |
+| | | | | | | **Total bobot penilaian** | **100** |
 
-Pola 3-tabel identik ini berlaku penuh untuk seluruh 46 MK di Dok. 043 (28 Core STI + 18 Peminatan): identitas + 4 CPMK ABCD + Sub-CPMK + 16 pekan dengan 4 titik Tugas 1 (20%) / UTS (25-30%) / Tugas 2 (20-25%) / UAS (30%). Tugas 1 dan Tugas 2 terintegrasi dalam baris Sub-CPMK untuk mengevaluasi 2-3 pertemuan sebelumnya, bersifat fleksibel dan kondisional.
+> **Catatan waktu pembelajaran (Dok. 052):** `TM` = Tatap Muka (1 SKS = 50 menit/pekan); `PT` = Penugasan Terstruktur (1 SKS = 60 menit/pekan); `BM` = Belajar Mandiri (1 SKS = 60 menit/pekan). Untuk MK 3 SKS: TM 150 + PT 180 + BM 180 = 510 menit/pekan. Kolom Pustaka pada tabel di atas disederhanakan menjadi `PERLU DATA DOSEN PENGAMPU`; daftar pustaka lengkap MK ini (3 pustaka utama + 5 pustaka pendukung) tersedia pada RPS definitif `PERANGKAT_AJAR/057_1_RPS_STI-103_ARSITEKTUR_DAN_ORGANISASI_SISTEM_TEKNOLOGI_INFORMASI_07112026.md` §I dan menjadi acuan saat RPS disahkan.
+
+Pola 3-tabel identik ini berlaku untuk seluruh 46 MK Core STI + Peminatan: matriks CPL–CPMK–BoK–guardrails di Dok. 043, dan paket perangkat ajar 5 dokumen di `PERANGKAT_AJAR/055`–`100`. RPS definitif MK ini: `PERANGKAT_AJAR/057_1_RPS_STI-103_ARSITEKTUR_DAN_ORGANISASI_SISTEM_TEKNOLOGI_INFORMASI_07112026.md` (9 halaman: sampul, identitas & capaian, matriks 16 pekan, naskah + rubrik Tugas 1/UTS/Tugas 2/UAS, lembar pengesahan). Tugas 1 dan Tugas 2 terintegrasi dalam baris Sub-CPMK untuk mengevaluasi 2–3 pertemuan sebelumnya, bersifat fleksibel dan kondisional.
 
 # DAFTAR PUSTAKA
 
 1. Dit. Belmawa. (2024). Panduan Penyusunan KPT Mendukung MBKM Menuju Indonesia Emas Edisi V. 2. Permendikbudristek 53/2023. 3. Perpres 8/2012 KKNI. 4. UU 12/2012 Dikti. 5. APTIKOM SI v2.0 (2024). 6. APTIKOM TI (2023). 7. ACM-AIS IS2020. 8. ACM-IEEE IT2017. 9. ACM CC2020. 10. LAM INFOKOM Instrumen Akreditasi. 11. Dok. 001–045 KURIKULUM2026_REVISI/ (bahan SISTEKIN). 12. Template_KPT_2024.docx (format acuan BAB I–XIV).
 
 ---
-*045 — Draft markdown mengikuti format Template_KPT_2024.docx (BAB I–XIV, 35 tabel) dengan isi SISTEKIN dari KURIKULUM2026_REVISI/. Pengganti struktur A-L pada 023 untuk keperluan kesetaraan format DOCX. Lanjut: lengkapi 15 titik UPPS, Tabel B riil, sampul RPS 67 MK, 6 BKP, transkrip/SKPI, Tabel N final, lalu konversi ke DOCX via convert_md_to_docx.py.*
-
-
-
-```mermaid
-flowchart BT
-    %% Definisi Warna (Classes)
-    classDef pink fill:#f9d0c4,stroke:#333,stroke-width:1px,color:black;
-    classDef white fill:#ffffff,stroke:#333,stroke-width:1px,color:black;
-    classDef tosca fill:#cbf3f0,stroke:#333,stroke-width:1px,color:black;
-    
-    %% --- SEMESTER 3 ---
-    subgraph Semester 3
-        S3_1["Struktur Data<br>PP | 1 | 4"]:::pink
-        S3_2["Kecerdasan Buatan<br>KK | 2 | 3"]:::tosca
-        S3_3["Sistem Manajemen Basis Data<br>KK | 2 | 3"]:::tosca
-    end
-
-    %% --- SEMESTER 2 ---
-    subgraph Semester 2
-        S2_1["Matematika Diskrit<br>PP | 1 | 3"]:::pink
-        S2_2["Organisasi dan Arsitektur Komputer<br>PP | 2 | 3"]:::pink
-        S2_3["Algoritma Pemrograman<br>PP | 1 | 4"]:::pink
-        S2_4["Teori Peluang dan Implementasi<br>KK | 2 | 3"]:::white
-        S2_5["Perancangan & Implementasi Basdat<br>KK | 1 | 3"]:::white
-    end
-
-    %% --- SEMESTER 1 ---
-    subgraph Semester 1
-        S1_1["Kalkulus<br>PP | 1 | 3"]:::pink
-        S1_2["Logika Matematika<br>PP | 1 | 3"]:::pink
-        S1_3["Pengenalan Pemrograman<br>PP | 1 | 3"]:::pink
-        S1_4["Statistika<br>PP | 1 | 2"]:::pink
-        S1_5["Pendidikan Pancasila<br>S | 1 | 2"]:::white
-    end
-
-    %% --- RELASI PRASYARAT (Panah Merah) ---
-    %% Format: NodeA --> NodeB
-    linkStyle default stroke:red,stroke-width:2px;
-
-    S1_1 --> S2_1
-    S1_2 --> S2_2
-    S1_3 --> S2_3
-    S1_4 --> S2_4
-    
-    S2_3 --> S3_1
-    S2_5 --> S3_3
+*045 — Draft markdown mengikuti format Template_KPT_2024.docx (BAB I–XIV, 35 tabel, 38 butir lampiran) dengan isi SISTEKIN dari KURIKULUM2026_REVISI/. Langkah berikutnya: (1) lengkapi 15 butir `[PERLU DATA UPPS]` pada §1.1 dan 13 butir lampiran berstatus 🔴 UPPS; (2) rakit butir 🟡 RAKIT (8, 9, 22, 25, 31, 32, 33) dan finalisasi butir 🟠 BARU (20, 23, 27, 30); (3) bangkitkan RPS 20 MK yang belum tersedia (8 MKWU + 12 MK FSTI); (4) konversi ke DOCX via `_tools/convert_md_to_docx.py`.*
